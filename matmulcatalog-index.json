@@ -1,0 +1,716 @@
+{
+  "spec": "matmulcatalog-index/1",
+  "name": "Explicit Fast Matrix Multiplication Rank Records (2026)",
+  "authors": [
+    "Rio Zelaya <https://github.com/riorio3>"
+  ],
+  "licence": "CC-BY-4.0",
+  "citation": "Rio Zelaya, Explicit Fast Matrix Multiplication Rank Records (2026), https://github.com/riorio3/fmm-records-2026",
+  "layout": "sparse-rows",
+  "c_order": "column-major",
+  "schemes": [
+    {
+      "path": "schemes/7x14x32_m1955_Z.json.gz",
+      "format": [
+        7,
+        14,
+        32
+      ],
+      "rank": 1955,
+      "class": "Z",
+      "sha256": "8171dcc012ff2682c9372945414b894c7888aaf49733c8370651c70af2730bf1",
+      "json_sha256": "71fe990a453147ad5aab17b9db73a45e1740ddda60896b7b5d34188b8919abe2",
+      "construction": "multi-bud serendipitous product",
+      "claim": "new",
+      "note": "2x4x7:46(23 buds) \u2297_S 7x8x1:56; beats 6-reg DP floor 2008 (-53); Lille 2017 (-62)",
+      "built_from": [
+        "https://github.com/dronperminov/FastMatrixMultiplication/blob/8e63d70/schemes/results/serendipitous_base/2x4x7_m46_e09c7dfeefbf3e287bf654d7e50748a9bc31fb2b_ZT.json"
+      ]
+    },
+    {
+      "path": "schemes/4x26x27_m1754_Q.json.gz",
+      "format": [
+        4,
+        26,
+        27
+      ],
+      "rank": 1754,
+      "class": "Q",
+      "sha256": "8a3ba83ad49d4eb61aee83303224383a78d4e03db50ce51c21f693bb4cb90e8a",
+      "json_sha256": "cb873f44bf9730aaea416415c191d703081db9fe4672c1788fefa66abe1c1d70",
+      "construction": "multi-bud serendipitous product",
+      "claim": "new",
+      "note": "2x3x13:65(16 buds) \u2297_S 2x9x2:32; beats 6-reg DP floor 1792 (-38); Lille 1828 (-74); Zortex 1811 (-57)",
+      "built_from": [
+        "https://github.com/dronperminov/FastMatrixMultiplication/blob/8e63d70/schemes/results/serendipitous_base/2x3x13_m65_2b88a550754ac2a735e80753e43ccef3b3d8c8e6_ZT.json",
+        "https://github.com/dronperminov/FastMatrixMultiplication/blob/8e63d70/schemes/results/serendipitous_base/2x2x9_m32_80d4a2ed40b43bf04507db550123bf72a2a2848e_ZT.json"
+      ]
+    },
+    {
+      "path": "schemes/4x22x27_m1503_Q.json.gz",
+      "format": [
+        4,
+        22,
+        27
+      ],
+      "rank": 1503,
+      "class": "Q",
+      "sha256": "d894e452bc2a3e8e49da570aa3858ae9784327261a5ed77a9e327d859f309801",
+      "json_sha256": "e2259544cb449946ad4d78740953c349e8155bde9cff9aff8c086639506db322",
+      "construction": "multi-bud serendipitous product",
+      "claim": "new",
+      "note": "2x3x11:55(16 buds) \u2297_S 2x9x2:32; beats 6-reg DP floor 1537 (-34); Lille 1556 (-53); Zortex 1549 (-46)",
+      "built_from": [
+        "https://github.com/dronperminov/FastMatrixMultiplication/blob/8e63d70/schemes/results/serendipitous_base/2x3x11_m55_f7a29b60b3ee95731f3ec225b60801d785b2e0cf_ZT.json",
+        "https://github.com/dronperminov/FastMatrixMultiplication/blob/8e63d70/schemes/results/serendipitous_base/2x2x9_m32_80d4a2ed40b43bf04507db550123bf72a2a2848e_ZT.json"
+      ]
+    },
+    {
+      "path": "schemes/7x14x27_m1671_Q.json.gz",
+      "format": [
+        7,
+        14,
+        27
+      ],
+      "rank": 1671,
+      "class": "Q",
+      "sha256": "2ff6c1b92a145caacb716d915b51e341c222d0e51fb03f5b9288d8ac9fc25dde",
+      "json_sha256": "43cb1f0d2fdb81f575e4f61b9feec2f64665aa2b8e539e9c2dcb367ba09d2e67",
+      "construction": "multi-bud serendipitous product",
+      "claim": "new",
+      "note": "2x3x7:35(16 buds) \u2297_S 7x9x1:63; beats 6-reg DP floor 1697 (-26); Lille 1697 (-26)",
+      "built_from": [
+        "https://github.com/dronperminov/FastMatrixMultiplication/blob/8e63d70/schemes/results/serendipitous_base/2x3x7_m35_c2aaabd19689841caf8b366aac103d35488a2625_ZT.json"
+      ]
+    },
+    {
+      "path": "schemes/7x16x32_m2208_Q.json.gz",
+      "format": [
+        7,
+        16,
+        32
+      ],
+      "rank": 2208,
+      "class": "Q",
+      "sha256": "8d5c5a5b7ad1293617e43ac5c2e16249eec29fbc9e0770a3b955a73eb09efddc",
+      "json_sha256": "31cd4c332b0ea690b7fc6311c8034a11061bc9e778d4c0083828ed8713d501b6",
+      "construction": "multi-bud serendipitous product",
+      "claim": "new",
+      "note": "2x4x7:46(23 buds) \u2297_S 8x8x1:64; beats 6-reg DP floor 2233 (-25); Lille 2266 (-58)",
+      "built_from": [
+        "https://github.com/dronperminov/FastMatrixMultiplication/blob/8e63d70/schemes/results/serendipitous_base/2x4x7_m46_e09c7dfeefbf3e287bf654d7e50748a9bc31fb2b_ZT.json"
+      ]
+    },
+    {
+      "path": "schemes/4x21x26_m1385_Z.json.gz",
+      "format": [
+        4,
+        21,
+        26
+      ],
+      "rank": 1385,
+      "class": "Z",
+      "sha256": "c1bc41317af2e5b43a3fffc32c7fe8db7405bfc56974b1200694f5c9f0d1fe0a",
+      "json_sha256": "4e2970eb157f3b9699b64dfd308cfa3ed121f3546b7b69fc3f93704e9b1a8725",
+      "construction": "multi-bud serendipitous product",
+      "claim": "new",
+      "note": "2x3x13:65(ZT, 16 buds) \u2297_S 2x7x2:25(ZT); beats 6-reg DP floor 1409 (-24); Lille 1428 (-43); Zortex 1422 (-37)",
+      "built_from": [
+        "https://github.com/dronperminov/FastMatrixMultiplication/blob/8e63d70/schemes/results/ZT/2x3x13_m65_ZT.json"
+      ]
+    },
+    {
+      "path": "schemes/7x16x27_m1890_Q.json.gz",
+      "format": [
+        7,
+        16,
+        27
+      ],
+      "rank": 1890,
+      "class": "Q",
+      "sha256": "9ce1a8dac4da104b5f8af9387b948914b4f1c65fdafc6e7687a3cb45915411e3",
+      "json_sha256": "231f6e096dc25163cfab2fa7184fb02cd58d1dae02a556b073b759c77d2bfca0",
+      "construction": "multi-bud serendipitous product",
+      "claim": "new",
+      "note": "2x3x7:35(16 buds) \u2297_S 8x9x1:72; beats 6-reg DP floor 1912 (-22); Lille 1935 (-45)",
+      "built_from": [
+        "https://github.com/dronperminov/FastMatrixMultiplication/blob/8e63d70/schemes/results/serendipitous_base/2x3x7_m35_c2aaabd19689841caf8b366aac103d35488a2625_ZT.json"
+      ]
+    },
+    {
+      "path": "schemes/7x16x28_m1955_Z.json.gz",
+      "format": [
+        7,
+        16,
+        28
+      ],
+      "rank": 1955,
+      "class": "Z",
+      "sha256": "a0954c31902849c6113c6d3967ead7bb5adaa87c7d9d40ac07af9149f4c9e5ab",
+      "json_sha256": "0e5d19ac8b0b367cc490081a3fd0d833101570a5be883b85b02732a8e484acb8",
+      "construction": "multi-bud serendipitous product",
+      "claim": "new",
+      "note": "2x4x7:46(23 buds) \u2297_S 8x7x1:56; beats 6-reg DP floor 1976 (-21); Lille 1990 (-35)",
+      "built_from": [
+        "https://github.com/dronperminov/FastMatrixMultiplication/blob/8e63d70/schemes/results/serendipitous_base/2x4x7_m46_e09c7dfeefbf3e287bf654d7e50748a9bc31fb2b_ZT.json"
+      ]
+    },
+    {
+      "path": "schemes/3x21x32_m1466_Z.json.gz",
+      "format": [
+        3,
+        21,
+        32
+      ],
+      "rank": 1466,
+      "class": "Z",
+      "sha256": "518ba962abef96138f0e138c1a7f5ad9bb6347b46473afe2f48629247360166a",
+      "json_sha256": "59c3de7d42f140c44304bb8c060faaeac644275e978b119ef87fd890a6fd6ff9",
+      "construction": "multi-bud serendipitous product",
+      "claim": "new",
+      "note": "3x3x4:31(10 buds) \u2297_S 1x7x8:56; beats 6-reg DP floor 1478 (-12); Lille 1493 (-27); Zortex 1488 (-22)",
+      "built_from": [
+        "https://github.com/dronperminov/FastMatrixMultiplication/blob/8e63d70/schemes/results/serendipitous_base/3x3x4_m31_f58644ff6cbc35700f4dbafba8ff056cb2b45881_ZT.json"
+      ]
+    },
+    {
+      "path": "schemes/4x24x26_m1560_Q.json.gz",
+      "format": [
+        4,
+        24,
+        26
+      ],
+      "rank": 1560,
+      "class": "Q",
+      "sha256": "ca0c6d15fcf2ee39a6b345fa51c2bb30333b6290784c3713304b038e7ac44853",
+      "json_sha256": "862f6d9d46f7197ece275f6f84f5b62f3da919bc4c72a9a0534f4cc79ec32852",
+      "construction": "multi-bud serendipitous product",
+      "claim": "new",
+      "note": "2x3x13:65(16 buds) \u2297_S 2x8x2:28; beats 6-reg DP floor 1572 (-12); Lille 1599 (-39)",
+      "built_from": [
+        "https://github.com/dronperminov/FastMatrixMultiplication/blob/8e63d70/schemes/results/serendipitous_base/2x3x13_m65_2b88a550754ac2a735e80753e43ccef3b3d8c8e6_ZT.json",
+        "https://github.com/dronperminov/FastMatrixMultiplication/blob/8e63d70/schemes/results/serendipitous_base/2x2x8_m28_506855793a06125ebc945b0f848679adb7a9fb76_ZT.json"
+      ]
+    },
+    {
+      "path": "schemes/4x22x30_m1668_Q.json.gz",
+      "format": [
+        4,
+        22,
+        30
+      ],
+      "rank": 1668,
+      "class": "Q",
+      "sha256": "8f869c27352c74b48554e93746c051f12bb8b59c0197f9f13009f49290fc433b",
+      "json_sha256": "03f0be3bd5c7a2657b89f234b9550440f8f7614e17cdcada160af20a5258fed0",
+      "construction": "multi-bud serendipitous product",
+      "claim": "new",
+      "note": "2x3x11:55(16 buds) \u2297_S 2x10x2:35; beats 6-reg DP floor 1680 (-12); Lille 1695 (-27)",
+      "built_from": [
+        "https://github.com/dronperminov/FastMatrixMultiplication/blob/8e63d70/schemes/results/serendipitous_base/2x3x11_m55_f7a29b60b3ee95731f3ec225b60801d785b2e0cf_ZT.json",
+        "https://github.com/dronperminov/FastMatrixMultiplication/blob/8e63d70/schemes/results/serendipitous_base/2x2x10_m35_345e170badac177dc04a57b8234798c8774be919_ZT.json"
+      ]
+    },
+    {
+      "path": "schemes/6x21x27_m2070_Z.json.gz",
+      "format": [
+        6,
+        21,
+        27
+      ],
+      "rank": 2070,
+      "class": "Z",
+      "sha256": "a684b6747b0e6011621b77c393b073914855e12ac4bada379455d5af5117b134",
+      "json_sha256": "4176ab697ea6ffa0d3af2afdab1d29e3d8cca346cf07acd84ef89255c1069964",
+      "construction": "multi-bud serendipitous product",
+      "claim": "new",
+      "note": "3x3x9:63(27 buds) \u2297_S 7x2x3:35; beats 6-reg DP floor 2080 (-10); Lille 2080 (-10)",
+      "built_from": [
+        "https://github.com/dronperminov/FastMatrixMultiplication/blob/8e63d70/schemes/results/naive_addition_reduced_ZT/3x3x9_m63_c411_ZT.json",
+        "https://github.com/dronperminov/FastMatrixMultiplication/blob/8e63d70/schemes/results/ZT/2x3x7_m35_ZT.json"
+      ]
+    },
+    {
+      "path": "schemes/8x14x32_m2175_Z.json.gz",
+      "format": [
+        8,
+        14,
+        32
+      ],
+      "rank": 2175,
+      "class": "Z",
+      "sha256": "36a944c88e03e03960993ea21c9a7ebeb0e6b339d43e9c5fb3f6ae2b74c227b4",
+      "json_sha256": "afa6893cff58ecbaabf787cfe2d6bd366b02ad1c66c2abdac38aafbf9b015a54",
+      "construction": "multi-bud serendipitous product",
+      "claim": "new",
+      "note": "2x4x8:51(24 buds) \u2297_S 7x2x4:45; beats 6-reg DP floor 2185 (-10); Lille 2208 (-33)",
+      "built_from": [
+        "https://github.com/dronperminov/FastMatrixMultiplication/blob/8e63d70/schemes/results/serendipitous_base/2x4x8_m51_4f8823917d1632e9d8a0f24c08bc414f7633f115_ZT.json",
+        "https://github.com/dronperminov/FastMatrixMultiplication/blob/8e63d70/schemes/results/ZT/2x4x7_m45_ZT.json"
+      ]
+    },
+    {
+      "path": "schemes/4x21x32_m1692_Z.json.gz",
+      "format": [
+        4,
+        21,
+        32
+      ],
+      "rank": 1692,
+      "class": "Z",
+      "sha256": "9c709f4413222d74a122dea432e9d9e9ae683d551a5ae28bb19fe20e54453c26",
+      "json_sha256": "1396e2e72739aa138a998e1546aef175eaef8ad5eb0b24b96fad204040fb0f31",
+      "construction": "multi-bud serendipitous product",
+      "claim": "new",
+      "note": "2x3x4:20(4 buds) \u2297_S 2x7x8:85; beats 6-reg DP floor 1700 (-8); Lille 1751 (-59); Zortex 1734 (-42)",
+      "built_from": [
+        "https://github.com/dronperminov/FastMatrixMultiplication/blob/8e63d70/schemes/results/serendipitous_base/2x3x4_m20_a7b0fa98be6128d1f09ab7d2845c1d4006d4e258_ZT.json",
+        "https://github.com/dronperminov/FastMatrixMultiplication/blob/8e63d70/schemes/known/avivorly/2x7x8_m85_Z.json"
+      ]
+    },
+    {
+      "path": "schemes/4x25x30_m1868_Q.json.gz",
+      "format": [
+        4,
+        25,
+        30
+      ],
+      "rank": 1868,
+      "class": "Q",
+      "sha256": "38656d166770b97ee1b0f545e45dbb0e6da3d1f0e4dd30f7bf32a3ee4364c15e",
+      "json_sha256": "a0d068f843a1329e79c2566c02d826a3765dd64f699ec26b5e2ef66ef7065ca8",
+      "construction": "multi-bud serendipitous product",
+      "claim": "new",
+      "note": "2x5x5:40(6 buds) \u2297_S 2x6x5:47; beats 6-reg DP floor 1876 (-8); Lille 1879 (-11)",
+      "built_from": [
+        "https://github.com/dronperminov/FastMatrixMultiplication/blob/8e63d70/schemes/results/serendipitous_base/2x5x5_m40_399ca970f6f933c14437f3192d72b7f936d20349_ZT.json",
+        "https://github.com/dronperminov/FastMatrixMultiplication/blob/8e63d70/schemes/results/serendipitous_base/2x5x6_m47_5ec0a82ac73bd3bfcc87c60784674ec9d83c136c_Z.json"
+      ]
+    },
+    {
+      "path": "schemes/4x26x32_m2064_Q.json.gz",
+      "format": [
+        4,
+        26,
+        32
+      ],
+      "rank": 2064,
+      "class": "Q",
+      "sha256": "ea915dc603e290d4de495438e5f7ab780c965bae8e52ae18aa0ebc2ebc9ed70a",
+      "json_sha256": "c87ddac6cb216f1e77d02c0bae4ace9c3574fb55952eb3737bd4f2fc7ae2f485",
+      "construction": "multi-bud serendipitous product",
+      "claim": "new",
+      "note": "2x4x13:84(24 buds) \u2297_S 2x8x2:28; beats 6-reg DP floor 2072 (-8); Lille 2134 (-70); Zortex 2109 (-45)",
+      "built_from": [
+        "https://github.com/dronperminov/FastMatrixMultiplication/blob/8e63d70/schemes/results/serendipitous_base/2x4x13_m84_e0fd00fee2bf6dbf51c5f85cffde8ef15b7d026f_Z.json",
+        "https://github.com/dronperminov/FastMatrixMultiplication/blob/8e63d70/schemes/results/serendipitous_base/2x2x8_m28_506855793a06125ebc945b0f848679adb7a9fb76_ZT.json"
+      ]
+    },
+    {
+      "path": "schemes/4x30x30_m2201_Q.json.gz",
+      "format": [
+        4,
+        30,
+        30
+      ],
+      "rank": 2201,
+      "class": "Q",
+      "sha256": "501ff792089dcb8df3a6e57456f0b9bf11e72197521e4d9368c13a25b035f306",
+      "json_sha256": "9f2625c96f87ef99a73b62e8ef56c1f6935d99708a2a91e89bf982e6561fc266",
+      "construction": "multi-bud serendipitous product",
+      "claim": "new",
+      "note": "2x5x6:47(4 buds) \u2297_S 2x6x5:47; beats 6-reg DP floor 2209 (-8); Lille 2209 (-8)",
+      "built_from": [
+        "https://github.com/dronperminov/FastMatrixMultiplication/blob/8e63d70/schemes/results/serendipitous_base/2x5x6_m47_5ec0a82ac73bd3bfcc87c60784674ec9d83c136c_Z.json"
+      ]
+    },
+    {
+      "path": "schemes/3x27x32_m1872_Q.json.gz",
+      "format": [
+        3,
+        27,
+        32
+      ],
+      "rank": 1872,
+      "class": "Q",
+      "sha256": "e26c6d75fe7c21f8aba18db5837374fc93bd1eb7aca3ce63313c1eed8d477f70",
+      "json_sha256": "20543db54a037da0f4517ae0d49a090756995bd7ab823ddea5ae0f9a63df68f9",
+      "construction": "multi-bud serendipitous product",
+      "claim": "new",
+      "note": "3x3x4:31(10 buds) \u2297_S 1x9x8:72; beats 6-reg DP floor 1879 (-7); Lille 1887 (-15)",
+      "built_from": [
+        "https://github.com/dronperminov/FastMatrixMultiplication/blob/8e63d70/schemes/results/serendipitous_base/3x3x4_m31_f58644ff6cbc35700f4dbafba8ff056cb2b45881_ZT.json"
+      ]
+    },
+    {
+      "path": "schemes/3x18x28_m1112_Z.json.gz",
+      "format": [
+        3,
+        18,
+        28
+      ],
+      "rank": 1112,
+      "class": "Z",
+      "sha256": "f0f6de8211765123ca0aa4397e51035f7a1c224e74068745ea9070d005b1e7ae",
+      "json_sha256": "ef99144599dc58414ef9c8dc0ddf1dc06ab34bd928755acf706d0820d4bc1412",
+      "construction": "multi-bud serendipitous product",
+      "claim": "new",
+      "note": "3x3x4:31(ZT, 10 buds) \u2297_S 1x6x7:42(ZT); beats 6-reg DP floor 1118 (-6); Lille 1122 (-10)"
+    },
+    {
+      "path": "schemes/3x24x28_m1466_Z.json.gz",
+      "format": [
+        3,
+        24,
+        28
+      ],
+      "rank": 1466,
+      "class": "Z",
+      "sha256": "3aacb1cdc4144f4fd7ad86c187776ad1de93d1e56e21160b5d3bc46f247f6055",
+      "json_sha256": "d211535415d73141c23fd5cf6b2ca777fa22a5d147693f7f1c3b7fb8043334e5",
+      "construction": "multi-bud serendipitous product",
+      "claim": "new",
+      "note": "3x3x4:31(10 buds) \u2297_S 1x8x7:56; beats 6-reg DP floor 1472 (-6); Lille 1472 (-6)",
+      "built_from": [
+        "https://github.com/dronperminov/FastMatrixMultiplication/blob/8e63d70/schemes/results/serendipitous_base/3x3x4_m31_f58644ff6cbc35700f4dbafba8ff056cb2b45881_ZT.json"
+      ]
+    },
+    {
+      "path": "schemes/4x26x30_m1947_Q.json.gz",
+      "format": [
+        4,
+        26,
+        30
+      ],
+      "rank": 1947,
+      "class": "Q",
+      "sha256": "8313407c3914ad5b365dffa6b1f9ad985ecf885f14c8c72ab3afec57f73768ef",
+      "json_sha256": "b334be5e02e36677724f82d4f5b82f113358501edbcc7ed9eedbb43a6bb54b54",
+      "construction": "multi-bud serendipitous product",
+      "claim": "new",
+      "note": "2x3x13:65(15 buds) \u2297_S 2x10x2:35; beats 6-reg DP floor 1953 (-6); Lille 1982 (-35); Zortex 1964 (-17)",
+      "built_from": [
+        "https://github.com/dronperminov/FastMatrixMultiplication/blob/8e63d70/schemes/results/serendipitous_base/2x3x13_m65_6ae67a3e9af5c5f572336e4a487abfe206e7f9ed_ZT.json",
+        "https://github.com/dronperminov/FastMatrixMultiplication/blob/8e63d70/schemes/results/serendipitous_base/2x2x10_m35_345e170badac177dc04a57b8234798c8774be919_ZT.json"
+      ]
+    },
+    {
+      "path": "schemes/4x21x22_m1180_Z.json.gz",
+      "format": [
+        4,
+        21,
+        22
+      ],
+      "rank": 1180,
+      "class": "Z",
+      "sha256": "8b4676aaf52e88285dc5efaaae46ac0c656c56681c622276c56bf7ba73965c33",
+      "json_sha256": "4924c264a58bf9e2bc18ac5931e4ec27cf244451014506fb833c0f5acdfcb6ee",
+      "construction": "multi-bud serendipitous product",
+      "claim": "new",
+      "note": "2x3x11:55(16 buds) \u2297_S 2x7x2:25; beats 6-reg DP floor 1185 (-5); Lille 1212 (-32); Zortex 1209 (-29)",
+      "built_from": [
+        "https://github.com/dronperminov/FastMatrixMultiplication/blob/8e63d70/schemes/results/serendipitous_base/2x3x11_m55_f7a29b60b3ee95731f3ec225b60801d785b2e0cf_ZT.json",
+        "https://github.com/dronperminov/FastMatrixMultiplication/blob/8e63d70/schemes/results/serendipitous_base/2x2x7_m25_ba1e7b672e2091b5e1ab9358893b60b34a271196_ZT.json"
+      ]
+    },
+    {
+      "path": "schemes/4x18x28_m1292_Q.json.gz",
+      "format": [
+        4,
+        18,
+        28
+      ],
+      "rank": 1292,
+      "class": "Q",
+      "sha256": "80cab7c6f40f5c2f8fe751d08342efa46720ce3c69c89a16afe1eaa66939bfb8",
+      "json_sha256": "142258759ed7d553dc055b3b9fa85257fa8415738b7954e8dbeac025489d743d",
+      "construction": "multi-bud serendipitous product",
+      "claim": "new",
+      "note": "2x3x14:70(16 buds) \u2297_S 2x6x2:21; beats 6-reg DP floor 1297 (-5); Lille 1316 (-24)",
+      "built_from": [
+        "https://github.com/dronperminov/FastMatrixMultiplication/blob/8e63d70/schemes/results/serendipitous_base/2x3x14_m70_39ac26f0360de99419d36abe6c9991c572e194d0_ZT.json",
+        "https://github.com/dronperminov/FastMatrixMultiplication/blob/8e63d70/schemes/known/alpha_tensor/2x2x6_m21_ZT.json"
+      ]
+    },
+    {
+      "path": "schemes/4x22x24_m1337_Q.json.gz",
+      "format": [
+        4,
+        22,
+        24
+      ],
+      "rank": 1337,
+      "class": "Q",
+      "sha256": "7b7c5cb6a4cf1a2c390448d9f4ee5f0b775f579426ff31cc0dc3334edfbb8337",
+      "json_sha256": "2748d6d9b15df467b591bef40f35d29bae1fb0e670d79fbe5fcc8708fde38fcd",
+      "construction": "multi-bud serendipitous product",
+      "claim": "new",
+      "note": "2x3x11:55(16 buds) \u2297_S 2x8x2:28; beats 6-reg DP floor 1342 (-5); Lille 1357 (-20)",
+      "built_from": [
+        "https://github.com/dronperminov/FastMatrixMultiplication/blob/8e63d70/schemes/results/serendipitous_base/2x3x11_m55_f7a29b60b3ee95731f3ec225b60801d785b2e0cf_ZT.json",
+        "https://github.com/dronperminov/FastMatrixMultiplication/blob/8e63d70/schemes/results/serendipitous_base/2x2x8_m28_506855793a06125ebc945b0f848679adb7a9fb76_ZT.json"
+      ]
+    },
+    {
+      "path": "schemes/4x26x28_m1820_Z.json.gz",
+      "format": [
+        4,
+        26,
+        28
+      ],
+      "rank": 1820,
+      "class": "Z",
+      "sha256": "12fcc78a50d69d5b0fe40df35ba88ed471d2be4a3afd7a8c646cf031900e9ad8",
+      "json_sha256": "fe2a0d96be390acd64325ab02baef93d71b7fde339b4f8347c618f4615d7df05",
+      "construction": "multi-bud serendipitous product",
+      "claim": "new",
+      "note": "2x4x13:84(24 buds) \u2297_S 2x7x2:25; beats 6-reg DP floor 1825 (-5); Lille 1868 (-48); Zortex 1866 (-46)",
+      "built_from": [
+        "https://github.com/dronperminov/FastMatrixMultiplication/blob/8e63d70/schemes/results/serendipitous_base/2x4x13_m84_e0fd00fee2bf6dbf51c5f85cffde8ef15b7d026f_Z.json",
+        "https://github.com/dronperminov/FastMatrixMultiplication/blob/8e63d70/schemes/results/serendipitous_base/2x2x7_m25_ba1e7b672e2091b5e1ab9358893b60b34a271196_ZT.json"
+      ]
+    },
+    {
+      "path": "schemes/7x16x18_m1286_Z.json.gz",
+      "format": [
+        7,
+        16,
+        18
+      ],
+      "rank": 1286,
+      "class": "Z",
+      "sha256": "c1e7944d5dbd58ee3f23458712dddeb54ea74707780606988ba6a2182dbf47e2",
+      "json_sha256": "3c17d84ed6740caba3358aa0e280a7648f32b96058450acefc5abed55b0699e7",
+      "construction": "multi-bud serendipitous product",
+      "claim": "new",
+      "note": "2x3x7:35(16 buds) \u2297_S 8x6x1:48; beats 6-reg DP floor 1290 (-4); Lille 1299 (-13)",
+      "built_from": [
+        "https://github.com/dronperminov/FastMatrixMultiplication/blob/8e63d70/schemes/results/serendipitous_base/2x3x7_m35_c2aaabd19689841caf8b366aac103d35488a2625_ZT.json"
+      ]
+    },
+    {
+      "path": "schemes/4x12x28_m890_Z.json.gz",
+      "format": [
+        4,
+        12,
+        28
+      ],
+      "rank": 890,
+      "class": "Z",
+      "sha256": "8fa8f41ef38233a9ed4fe2926a7d8df8f2a97ac8b3e023912e940d1f4b2d72a4",
+      "json_sha256": "d00b318533b477ac5eda59f865f5cf07ba54199b09b728f6c757d2d01effa444",
+      "construction": "multi-bud serendipitous product",
+      "claim": "new",
+      "note": "2x3x4:20(Z, 2 W-buds) \u2297_S 2x4x7:45(ZT); beats 6-reg DP floor 893 (-3); Lille 900 (-10); Zortex 895 (-5)",
+      "built_from": [
+        "https://github.com/dronperminov/FastMatrixMultiplication/blob/8e63d70/schemes/results/ZT/2x4x7_m45_ZT.json"
+      ]
+    },
+    {
+      "path": "schemes/4x15x28_m1094_Z.json.gz",
+      "format": [
+        4,
+        15,
+        28
+      ],
+      "rank": 1094,
+      "class": "Z",
+      "sha256": "9580578d7dc8224e5abbf1eb3162db1025f66a2a8a249e37ad3cae1d26371b7a",
+      "json_sha256": "854816cf2a6fad09c7a51d79a2fa22ef6246277637ea5f8b59317acde09fca7f",
+      "construction": "multi-bud serendipitous product",
+      "claim": "new",
+      "note": "2x3x4:20(2 buds) \u2297_S 2x5x7:55; beats 6-reg DP floor 1097 (-3); Lille 1100 (-6)",
+      "built_from": [
+        "https://github.com/dronperminov/FastMatrixMultiplication/blob/8e63d70/schemes/results/serendipitous_base/2x3x4_m20_1a73d5628897e0e0f32ac28134a0a5f5ba0608cb_Z.json",
+        "https://github.com/dronperminov/FastMatrixMultiplication/blob/8e63d70/schemes/results/ZT/2x5x7_m55_ZT.json"
+      ]
+    },
+    {
+      "path": "schemes/4x21x28_m1495_Z.json.gz",
+      "format": [
+        4,
+        21,
+        28
+      ],
+      "rank": 1495,
+      "class": "Z",
+      "sha256": "522f09b94703b663804d8a16b76499e60550564bff784ca2aa048918735aa372",
+      "json_sha256": "21f40707a472188ea37be161d61c9a36a9498d47f1e8a9973423a6a51fd4019e",
+      "construction": "multi-bud serendipitous product",
+      "claim": "new",
+      "note": "2x4x7:46(23 buds) \u2297_S 2x7x3:35; beats 6-reg DP floor 1498 (-3); Lille 1518 (-23)",
+      "built_from": [
+        "https://github.com/dronperminov/FastMatrixMultiplication/blob/8e63d70/schemes/results/serendipitous_base/2x4x7_m46_e09c7dfeefbf3e287bf654d7e50748a9bc31fb2b_ZT.json",
+        "https://github.com/dronperminov/FastMatrixMultiplication/blob/8e63d70/schemes/results/ZT/2x3x7_m35_ZT.json"
+      ]
+    },
+    {
+      "path": "schemes/4x15x24_m936_Q.json.gz",
+      "format": [
+        4,
+        15,
+        24
+      ],
+      "rank": 936,
+      "class": "Q",
+      "sha256": "b13c6a4e81f8659c87d4369e85f2c901eaea615936a2048a150e4aba2418f588",
+      "json_sha256": "fed599286042a11a0da61ecd4c133e940377a10be09ef0661ab339d6641c8991",
+      "construction": "multi-bud serendipitous product",
+      "claim": "new",
+      "note": "2x3x4:20(2 buds) \u2297_S 2x5x6:47; beats 6-reg DP floor 938 (-2); Lille 940 (-4)",
+      "built_from": [
+        "https://github.com/dronperminov/FastMatrixMultiplication/blob/8e63d70/schemes/results/serendipitous_base/2x3x4_m20_1a73d5628897e0e0f32ac28134a0a5f5ba0608cb_Z.json",
+        "https://github.com/dronperminov/FastMatrixMultiplication/blob/8e63d70/schemes/results/serendipitous_base/2x5x6_m47_5ec0a82ac73bd3bfcc87c60784674ec9d83c136c_Z.json"
+      ]
+    },
+    {
+      "path": "schemes/4x13x27_m940_Z.json.gz",
+      "format": [
+        4,
+        13,
+        27
+      ],
+      "rank": 940,
+      "class": "Z",
+      "sha256": "f2de89667a4e36e7b766594b32b4d84c02fdd098a5f8ad0dc91f77b1ed45bab5",
+      "json_sha256": "0063aef9d7dd9e1b4aff9df9ef5d4aab2d5753e66e38b8d87ad6b1511a964115",
+      "construction": "multi-bud serendipitous product",
+      "claim": "new",
+      "note": "2x3x13:65(15 buds) \u2297_S 2x9x1:18; beats 6-reg DP floor 942 (-2); Lille 943 (-3)",
+      "built_from": [
+        "https://github.com/dronperminov/FastMatrixMultiplication/blob/8e63d70/schemes/results/serendipitous_base/2x3x13_m65_6ae67a3e9af5c5f572336e4a487abfe206e7f9ed_ZT.json"
+      ]
+    },
+    {
+      "path": "schemes/4x21x24_m1273_Z.json.gz",
+      "format": [
+        4,
+        21,
+        24
+      ],
+      "rank": 1273,
+      "class": "Z",
+      "sha256": "075afd767b52242e8435858f055a6a265b754b2a49b8e1cfb9d9e3b8ae9cc2a4",
+      "json_sha256": "eb9f22707fa002d16607999d97327d112704b1d6d614b30896ec0d9244b638ed",
+      "construction": "multi-bud serendipitous product",
+      "claim": "new",
+      "note": "2x7x8:85(2 buds) \u2297_S 2x3x3:15; beats 6-reg DP floor 1275 (-2); Lille 1294 (-21)",
+      "built_from": [
+        "https://github.com/dronperminov/FastMatrixMultiplication/blob/8e63d70/schemes/known/avivorly/2x7x8_m85_Z.json",
+        "https://github.com/dronperminov/FastMatrixMultiplication/blob/8e63d70/schemes/known/alpha_tensor/2x3x3_m15_ZT.json"
+      ]
+    },
+    {
+      "path": "schemes/4x18x32_m1472_Z.json.gz",
+      "format": [
+        4,
+        18,
+        32
+      ],
+      "rank": 1472,
+      "class": "Z",
+      "sha256": "1cd66e7ef605c5a3d4de194edcf5e1de95ec4b5b90d0c032130034e6ef7e1daa",
+      "json_sha256": "b97488d3f2422270f5f485c8e7712744d9922ce49c1c94e3f70b5a69fbfe8c74",
+      "construction": "multi-bud serendipitous product",
+      "claim": "new",
+      "note": "2x3x4:20(2 buds) \u2297_S 2x6x8:74; beats 6-reg DP floor 1474 (-2); Lille 1498 (-26)",
+      "built_from": [
+        "https://github.com/dronperminov/FastMatrixMultiplication/blob/8e63d70/schemes/results/serendipitous_base/2x3x4_m20_1a73d5628897e0e0f32ac28134a0a5f5ba0608cb_Z.json",
+        "https://github.com/dronperminov/FastMatrixMultiplication/blob/8e63d70/schemes/known/avivorly/2x6x8_m74_Z.json"
+      ]
+    },
+    {
+      "path": "schemes/4x21x30_m1598_Q.json.gz",
+      "format": [
+        4,
+        21,
+        30
+      ],
+      "rank": 1598,
+      "class": "Q",
+      "sha256": "8c2f835e73621cd3690c8126610558746664c0d4610e460005791ccbfa8a4a97",
+      "json_sha256": "56cdc84fdb9f2939481da8ed4763808dc8778dade9c341c0c9c8913afd8a00c8",
+      "construction": "multi-bud serendipitous product",
+      "claim": "new",
+      "note": "2x3x7:35(16 buds) \u2297_S 2x10x3:50; beats 6-reg DP floor 1600 (-2); Lille 1624 (-26)",
+      "built_from": [
+        "https://github.com/dronperminov/FastMatrixMultiplication/blob/8e63d70/schemes/results/serendipitous_base/2x3x7_m35_c2aaabd19689841caf8b366aac103d35488a2625_ZT.json",
+        "https://github.com/dronperminov/FastMatrixMultiplication/blob/8e63d70/schemes/results/ZT/2x3x10_m50_ZT.json"
+      ]
+    },
+    {
+      "path": "schemes/4x27x28_m1884_Q.json.gz",
+      "format": [
+        4,
+        27,
+        28
+      ],
+      "rank": 1884,
+      "class": "Q",
+      "sha256": "3069183494a38316078b4ced60cdbe8018857478c3cfbb943a83727c171c909d",
+      "json_sha256": "196ef41ccd811453a1c10b38567aab7778e8845c3a60e7750e3ba6b091b1838d",
+      "construction": "multi-bud serendipitous product",
+      "claim": "new",
+      "note": "2x3x7:35(16 buds) \u2297_S 2x9x4:58; beats 6-reg DP floor 1886 (-2); Lille 1926 (-42)",
+      "built_from": [
+        "https://github.com/dronperminov/FastMatrixMultiplication/blob/8e63d70/schemes/results/serendipitous_base/2x3x7_m35_c2aaabd19689841caf8b366aac103d35488a2625_ZT.json",
+        "https://github.com/dronperminov/FastMatrixMultiplication/blob/8e63d70/schemes/results/ZT/2x4x9_m58_ZT.json"
+      ]
+    },
+    {
+      "path": "schemes/4x14x27_m1002_Q.json.gz",
+      "format": [
+        4,
+        14,
+        27
+      ],
+      "rank": 1002,
+      "class": "Q",
+      "sha256": "ea5bf5fd5a7b57e185a5cb82fcae5d237b40442aa6a487ff5e029603b82aa37f",
+      "json_sha256": "53d7aafeb74f9d2a08ae4ce6e4befb66bb419b17b0d1ad5088d674a0c35908ea",
+      "construction": "multi-bud serendipitous product",
+      "claim": "new",
+      "note": "2x3x14:70(16 buds) \u2297_S 2x9x1:18; beats 6-reg DP floor 1003 (-1); Lille 1009 (-7)",
+      "built_from": [
+        "https://github.com/dronperminov/FastMatrixMultiplication/blob/8e63d70/schemes/results/serendipitous_base/2x3x14_m70_4e426348b7c5f4d0a4d619d6c0bd3e1b752ed81e_ZT.json"
+      ]
+    },
+    {
+      "path": "schemes/4x20x21_m1080_Z.json.gz",
+      "format": [
+        4,
+        20,
+        21
+      ],
+      "rank": 1080,
+      "class": "Z",
+      "sha256": "00df106bf332b888365407ba036528f365810269147f1088b709ce652f4f7a9e",
+      "json_sha256": "3c087825282b202ee57da13848b8afee834c71fde7c0042cbb0d7ce7a8ec472d",
+      "construction": "multi-bud serendipitous product",
+      "claim": "new",
+      "note": "2x3x10:50(16 buds) \u2297_S 2x7x2:25; beats 6-reg DP floor 1081 (-1); Lille 1096 (-16)",
+      "built_from": [
+        "https://github.com/dronperminov/FastMatrixMultiplication/blob/8e63d70/schemes/results/serendipitous_base/2x3x10_m50_fc89070a9b3ee765f588fa8dd02f8e3237cd9076_ZT.json",
+        "https://github.com/dronperminov/FastMatrixMultiplication/blob/8e63d70/schemes/results/serendipitous_base/2x2x7_m25_ba1e7b672e2091b5e1ab9358893b60b34a271196_ZT.json"
+      ]
+    },
+    {
+      "path": "schemes/10x13x27_m2137_Z.json.gz",
+      "format": [
+        10,
+        13,
+        27
+      ],
+      "rank": 2137,
+      "class": "Z",
+      "sha256": "8f73ebe4569cca13532d6e9cbfb2c0319f23f6a31d3926886f7a2ca39354bee5",
+      "json_sha256": "69a4acbd6f3875b007e332b43d9b2dee3f17086d975b732026f1c1b40a62da8c",
+      "construction": "multi-bud serendipitous product",
+      "claim": "new",
+      "note": "2x3x13:65(16 buds) \u2297_S 5x9x1:45; beats 6-reg DP floor 2138 (-1); Lille 2154 (-17)",
+      "built_from": [
+        "https://github.com/dronperminov/FastMatrixMultiplication/blob/8e63d70/schemes/results/serendipitous_base/2x3x13_m65_b781fcc8cac01b1fba00d51fa7706b582ae23f35_ZT.json"
+      ]
+    }
+  ]
+}
