@@ -1,0 +1,7117 @@
+{
+  "perminov_repo": "https://github.com/dronperminov/FastMatrixMultiplication",
+  "perminov_commit": "8e63d70",
+  "total_records": 38,
+  "unique_upstream_base_files": [
+    "schemes/known/alpha_tensor/2x2x6_m21_ZT.json",
+    "schemes/known/alpha_tensor/2x3x3_m15_ZT.json",
+    "schemes/known/alpha_tensor/3x3x4_m29_Z.json",
+    "schemes/known/avivorly/2x10x10_m148_Q.json",
+    "schemes/known/avivorly/2x6x10_m92_Q.json",
+    "schemes/known/avivorly/2x6x8_m74_Z.json",
+    "schemes/known/avivorly/2x6x9_m83_Q.json",
+    "schemes/known/avivorly/2x7x10_m107_Z.json",
+    "schemes/known/avivorly/2x7x16_m168_Z.json",
+    "schemes/known/avivorly/2x7x8_m85_Z.json",
+    "schemes/known/avivorly/2x7x9_m96_Q.json",
+    "schemes/known/avivorly/2x8x10_m120_Z.json",
+    "schemes/known/avivorly/2x8x12_m144_Z.json",
+    "schemes/known/avivorly/2x8x8_m96_Q.json",
+    "schemes/known/avivorly/2x8x9_m108_Q.json",
+    "schemes/known/avivorly/2x9x10_m134_Q.json",
+    "schemes/known/avivorly/2x9x12_m160_Z.json",
+    "schemes/known/avivorly/3x8x9_m162_Z.json",
+    "schemes/results/ZT/2x3x10_m50_ZT.json",
+    "schemes/results/ZT/2x3x7_m35_ZT.json",
+    "schemes/results/ZT/2x4x10_m64_ZT.json",
+    "schemes/results/ZT/2x4x7_m45_ZT.json",
+    "schemes/results/ZT/2x4x8_m51_ZT.json",
+    "schemes/results/ZT/2x4x9_m58_ZT.json",
+    "schemes/results/ZT/2x5x7_m55_ZT.json",
+    "schemes/results/ZT/2x5x9_m71_ZT.json",
+    "schemes/results/ZT/2x6x6_m56_ZT.json",
+    "schemes/results/ZT/2x6x7_m65_ZT.json",
+    "schemes/results/ZT/3x5x9_m102_ZT.json",
+    "schemes/results/ZT/3x6x8_m108_ZT.json",
+    "schemes/results/ZT/3x7x9_m141_ZT.json",
+    "schemes/results/ZT/4x5x9_m132_ZT.json",
+    "schemes/results/ZT/5x5x9_m161_ZT.json",
+    "schemes/results/naive_addition_reduced_ZT/3x3x9_m63_c411_ZT.json",
+    "schemes/results/serendipitous_base/2x2x10_m35_345e170badac177dc04a57b8234798c8774be919_ZT.json",
+    "schemes/results/serendipitous_base/2x2x7_m25_ba1e7b672e2091b5e1ab9358893b60b34a271196_ZT.json",
+    "schemes/results/serendipitous_base/2x2x8_m28_506855793a06125ebc945b0f848679adb7a9fb76_ZT.json",
+    "schemes/results/serendipitous_base/2x2x9_m32_80d4a2ed40b43bf04507db550123bf72a2a2848e_ZT.json",
+    "schemes/results/serendipitous_base/2x3x10_m50_fc89070a9b3ee765f588fa8dd02f8e3237cd9076_ZT.json",
+    "schemes/results/serendipitous_base/2x3x11_m55_f7a29b60b3ee95731f3ec225b60801d785b2e0cf_ZT.json",
+    "schemes/results/serendipitous_base/2x3x13_m65_2b88a550754ac2a735e80753e43ccef3b3d8c8e6_ZT.json",
+    "schemes/results/serendipitous_base/2x3x13_m65_6ae67a3e9af5c5f572336e4a487abfe206e7f9ed_ZT.json",
+    "schemes/results/serendipitous_base/2x3x13_m65_b781fcc8cac01b1fba00d51fa7706b582ae23f35_ZT.json",
+    "schemes/results/serendipitous_base/2x3x14_m70_39ac26f0360de99419d36abe6c9991c572e194d0_ZT.json",
+    "schemes/results/serendipitous_base/2x3x14_m70_4e426348b7c5f4d0a4d619d6c0bd3e1b752ed81e_ZT.json",
+    "schemes/results/serendipitous_base/2x3x4_m20_1a73d5628897e0e0f32ac28134a0a5f5ba0608cb_Z.json",
+    "schemes/results/serendipitous_base/2x3x4_m20_a7b0fa98be6128d1f09ab7d2845c1d4006d4e258_ZT.json",
+    "schemes/results/serendipitous_base/2x3x7_m35_c2aaabd19689841caf8b366aac103d35488a2625_ZT.json",
+    "schemes/results/serendipitous_base/2x3x9_m45_6ae2c908a899e41ace697ff0fd9d664dd1fae613_ZT.json",
+    "schemes/results/serendipitous_base/2x4x13_m84_e0fd00fee2bf6dbf51c5f85cffde8ef15b7d026f_Z.json",
+    "schemes/results/serendipitous_base/2x4x7_m46_e09c7dfeefbf3e287bf654d7e50748a9bc31fb2b_ZT.json",
+    "schemes/results/serendipitous_base/2x4x8_m51_4f8823917d1632e9d8a0f24c08bc414f7633f115_ZT.json",
+    "schemes/results/serendipitous_base/2x5x5_m40_399ca970f6f933c14437f3192d72b7f936d20349_ZT.json",
+    "schemes/results/serendipitous_base/2x5x6_m47_5ec0a82ac73bd3bfcc87c60784674ec9d83c136c_Z.json",
+    "schemes/results/serendipitous_base/3x3x4_m31_f58644ff6cbc35700f4dbafba8ff056cb2b45881_ZT.json"
+  ],
+  "recipes": [
+    {
+      "shape": "7x14x32",
+      "format": [
+        7,
+        14,
+        32
+      ],
+      "rank": 1955,
+      "class": "Z",
+      "scheme_path": "schemes/7x14x32_m1955_Z.json.gz",
+      "mode": "Z",
+      "s1_dims": [
+        2,
+        4,
+        7
+      ],
+      "s1_rank": 46,
+      "s1_relpath": "schemes/results/serendipitous_base/2x4x7_m46_e09c7dfeefbf3e287bf654d7e50748a9bc31fb2b_ZT.json",
+      "s2_dims": [
+        7,
+        8,
+        1
+      ],
+      "s2_rank": 56,
+      "s2_relpath": "naive",
+      "bud_groups": 23,
+      "s3_substitutions": [
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            7,
+            8,
+            2
+          ],
+          "s3_rank": 85,
+          "s3_relpath": "schemes/known/avivorly/2x7x8_m85_Z.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            7,
+            8,
+            2
+          ],
+          "s3_rank": 85,
+          "s3_relpath": "schemes/known/avivorly/2x7x8_m85_Z.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            7,
+            8,
+            2
+          ],
+          "s3_rank": 85,
+          "s3_relpath": "schemes/known/avivorly/2x7x8_m85_Z.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            7,
+            8,
+            2
+          ],
+          "s3_rank": 85,
+          "s3_relpath": "schemes/known/avivorly/2x7x8_m85_Z.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            7,
+            8,
+            2
+          ],
+          "s3_rank": 85,
+          "s3_relpath": "schemes/known/avivorly/2x7x8_m85_Z.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            7,
+            8,
+            2
+          ],
+          "s3_rank": 85,
+          "s3_relpath": "schemes/known/avivorly/2x7x8_m85_Z.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            7,
+            8,
+            2
+          ],
+          "s3_rank": 85,
+          "s3_relpath": "schemes/known/avivorly/2x7x8_m85_Z.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            7,
+            8,
+            2
+          ],
+          "s3_rank": 85,
+          "s3_relpath": "schemes/known/avivorly/2x7x8_m85_Z.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            7,
+            8,
+            2
+          ],
+          "s3_rank": 85,
+          "s3_relpath": "schemes/known/avivorly/2x7x8_m85_Z.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            7,
+            8,
+            2
+          ],
+          "s3_rank": 85,
+          "s3_relpath": "schemes/known/avivorly/2x7x8_m85_Z.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            7,
+            8,
+            2
+          ],
+          "s3_rank": 85,
+          "s3_relpath": "schemes/known/avivorly/2x7x8_m85_Z.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            7,
+            8,
+            2
+          ],
+          "s3_rank": 85,
+          "s3_relpath": "schemes/known/avivorly/2x7x8_m85_Z.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            7,
+            8,
+            2
+          ],
+          "s3_rank": 85,
+          "s3_relpath": "schemes/known/avivorly/2x7x8_m85_Z.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            7,
+            8,
+            2
+          ],
+          "s3_rank": 85,
+          "s3_relpath": "schemes/known/avivorly/2x7x8_m85_Z.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            7,
+            8,
+            2
+          ],
+          "s3_rank": 85,
+          "s3_relpath": "schemes/known/avivorly/2x7x8_m85_Z.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            7,
+            8,
+            2
+          ],
+          "s3_rank": 85,
+          "s3_relpath": "schemes/known/avivorly/2x7x8_m85_Z.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            7,
+            8,
+            2
+          ],
+          "s3_rank": 85,
+          "s3_relpath": "schemes/known/avivorly/2x7x8_m85_Z.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            7,
+            8,
+            2
+          ],
+          "s3_rank": 85,
+          "s3_relpath": "schemes/known/avivorly/2x7x8_m85_Z.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            7,
+            8,
+            2
+          ],
+          "s3_rank": 85,
+          "s3_relpath": "schemes/known/avivorly/2x7x8_m85_Z.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            7,
+            8,
+            2
+          ],
+          "s3_rank": 85,
+          "s3_relpath": "schemes/known/avivorly/2x7x8_m85_Z.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            7,
+            8,
+            2
+          ],
+          "s3_rank": 85,
+          "s3_relpath": "schemes/known/avivorly/2x7x8_m85_Z.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            7,
+            8,
+            2
+          ],
+          "s3_rank": 85,
+          "s3_relpath": "schemes/known/avivorly/2x7x8_m85_Z.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            7,
+            8,
+            2
+          ],
+          "s3_rank": 85,
+          "s3_relpath": "schemes/known/avivorly/2x7x8_m85_Z.json"
+        }
+      ]
+    },
+    {
+      "shape": "4x26x27",
+      "format": [
+        4,
+        26,
+        27
+      ],
+      "rank": 1754,
+      "class": "Q",
+      "scheme_path": "schemes/4x26x27_m1754_Q.json.gz",
+      "mode": "any",
+      "s1_dims": [
+        2,
+        3,
+        13
+      ],
+      "s1_rank": 65,
+      "s1_relpath": "schemes/results/serendipitous_base/2x3x13_m65_2b88a550754ac2a735e80753e43ccef3b3d8c8e6_ZT.json",
+      "s2_dims": [
+        2,
+        9,
+        2
+      ],
+      "s2_rank": 32,
+      "s2_relpath": "schemes/results/serendipitous_base/2x2x9_m32_80d4a2ed40b43bf04507db550123bf72a2a2848e_ZT.json",
+      "bud_groups": 16,
+      "s3_substitutions": [
+        {
+          "axis": "U",
+          "bud_size": 5,
+          "s3_dims": [
+            2,
+            9,
+            10
+          ],
+          "s3_rank": 134,
+          "s3_relpath": "schemes/known/avivorly/2x9x10_m134_Q.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 4,
+          "s3_dims": [
+            2,
+            9,
+            8
+          ],
+          "s3_rank": 108,
+          "s3_relpath": "schemes/known/avivorly/2x8x9_m108_Q.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 4,
+          "s3_dims": [
+            2,
+            9,
+            8
+          ],
+          "s3_rank": 108,
+          "s3_relpath": "schemes/known/avivorly/2x8x9_m108_Q.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 4,
+          "s3_dims": [
+            2,
+            9,
+            8
+          ],
+          "s3_rank": 108,
+          "s3_relpath": "schemes/known/avivorly/2x8x9_m108_Q.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 4,
+          "s3_dims": [
+            2,
+            9,
+            8
+          ],
+          "s3_rank": 108,
+          "s3_relpath": "schemes/known/avivorly/2x8x9_m108_Q.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 4,
+          "s3_dims": [
+            2,
+            9,
+            8
+          ],
+          "s3_rank": 108,
+          "s3_relpath": "schemes/known/avivorly/2x8x9_m108_Q.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 4,
+          "s3_dims": [
+            2,
+            9,
+            8
+          ],
+          "s3_rank": 108,
+          "s3_relpath": "schemes/known/avivorly/2x8x9_m108_Q.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 4,
+          "s3_dims": [
+            2,
+            9,
+            8
+          ],
+          "s3_rank": 108,
+          "s3_relpath": "schemes/known/avivorly/2x8x9_m108_Q.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 4,
+          "s3_dims": [
+            2,
+            9,
+            8
+          ],
+          "s3_rank": 108,
+          "s3_relpath": "schemes/known/avivorly/2x8x9_m108_Q.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 4,
+          "s3_dims": [
+            2,
+            9,
+            8
+          ],
+          "s3_rank": 108,
+          "s3_relpath": "schemes/known/avivorly/2x8x9_m108_Q.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 4,
+          "s3_dims": [
+            2,
+            9,
+            8
+          ],
+          "s3_rank": 108,
+          "s3_relpath": "schemes/known/avivorly/2x8x9_m108_Q.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 4,
+          "s3_dims": [
+            2,
+            9,
+            8
+          ],
+          "s3_rank": 108,
+          "s3_relpath": "schemes/known/avivorly/2x8x9_m108_Q.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 4,
+          "s3_dims": [
+            2,
+            9,
+            8
+          ],
+          "s3_rank": 108,
+          "s3_relpath": "schemes/known/avivorly/2x8x9_m108_Q.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 4,
+          "s3_dims": [
+            2,
+            9,
+            8
+          ],
+          "s3_rank": 108,
+          "s3_relpath": "schemes/known/avivorly/2x8x9_m108_Q.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 4,
+          "s3_dims": [
+            2,
+            9,
+            8
+          ],
+          "s3_rank": 108,
+          "s3_relpath": "schemes/known/avivorly/2x8x9_m108_Q.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 4,
+          "s3_dims": [
+            2,
+            9,
+            8
+          ],
+          "s3_rank": 108,
+          "s3_relpath": "schemes/known/avivorly/2x8x9_m108_Q.json"
+        }
+      ]
+    },
+    {
+      "shape": "4x22x27",
+      "format": [
+        4,
+        22,
+        27
+      ],
+      "rank": 1503,
+      "class": "Q",
+      "scheme_path": "schemes/4x22x27_m1503_Q.json.gz",
+      "mode": "any",
+      "s1_dims": [
+        2,
+        3,
+        11
+      ],
+      "s1_rank": 55,
+      "s1_relpath": "schemes/results/serendipitous_base/2x3x11_m55_f7a29b60b3ee95731f3ec225b60801d785b2e0cf_ZT.json",
+      "s2_dims": [
+        2,
+        9,
+        2
+      ],
+      "s2_rank": 32,
+      "s2_relpath": "schemes/results/serendipitous_base/2x2x9_m32_80d4a2ed40b43bf04507db550123bf72a2a2848e_ZT.json",
+      "bud_groups": 16,
+      "s3_substitutions": [
+        {
+          "axis": "U",
+          "bud_size": 4,
+          "s3_dims": [
+            2,
+            9,
+            8
+          ],
+          "s3_rank": 108,
+          "s3_relpath": "schemes/known/avivorly/2x8x9_m108_Q.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 4,
+          "s3_dims": [
+            2,
+            9,
+            8
+          ],
+          "s3_rank": 108,
+          "s3_relpath": "schemes/known/avivorly/2x8x9_m108_Q.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 4,
+          "s3_dims": [
+            2,
+            9,
+            8
+          ],
+          "s3_rank": 108,
+          "s3_relpath": "schemes/known/avivorly/2x8x9_m108_Q.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 4,
+          "s3_dims": [
+            2,
+            9,
+            8
+          ],
+          "s3_rank": 108,
+          "s3_relpath": "schemes/known/avivorly/2x8x9_m108_Q.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 4,
+          "s3_dims": [
+            2,
+            9,
+            8
+          ],
+          "s3_rank": 108,
+          "s3_relpath": "schemes/known/avivorly/2x8x9_m108_Q.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 4,
+          "s3_dims": [
+            2,
+            9,
+            8
+          ],
+          "s3_rank": 108,
+          "s3_relpath": "schemes/known/avivorly/2x8x9_m108_Q.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 4,
+          "s3_dims": [
+            2,
+            9,
+            8
+          ],
+          "s3_rank": 108,
+          "s3_relpath": "schemes/known/avivorly/2x8x9_m108_Q.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 4,
+          "s3_dims": [
+            2,
+            9,
+            8
+          ],
+          "s3_rank": 108,
+          "s3_relpath": "schemes/known/avivorly/2x8x9_m108_Q.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 3,
+          "s3_dims": [
+            2,
+            9,
+            6
+          ],
+          "s3_rank": 83,
+          "s3_relpath": "schemes/known/avivorly/2x6x9_m83_Q.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 3,
+          "s3_dims": [
+            2,
+            9,
+            6
+          ],
+          "s3_rank": 83,
+          "s3_relpath": "schemes/known/avivorly/2x6x9_m83_Q.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 3,
+          "s3_dims": [
+            2,
+            9,
+            6
+          ],
+          "s3_rank": 83,
+          "s3_relpath": "schemes/known/avivorly/2x6x9_m83_Q.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 3,
+          "s3_dims": [
+            2,
+            9,
+            6
+          ],
+          "s3_rank": 83,
+          "s3_relpath": "schemes/known/avivorly/2x6x9_m83_Q.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 3,
+          "s3_dims": [
+            2,
+            9,
+            6
+          ],
+          "s3_rank": 83,
+          "s3_relpath": "schemes/known/avivorly/2x6x9_m83_Q.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 3,
+          "s3_dims": [
+            2,
+            9,
+            6
+          ],
+          "s3_rank": 83,
+          "s3_relpath": "schemes/known/avivorly/2x6x9_m83_Q.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 3,
+          "s3_dims": [
+            2,
+            9,
+            6
+          ],
+          "s3_rank": 83,
+          "s3_relpath": "schemes/known/avivorly/2x6x9_m83_Q.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            2,
+            9,
+            4
+          ],
+          "s3_rank": 58,
+          "s3_relpath": "schemes/results/ZT/2x4x9_m58_ZT.json"
+        }
+      ]
+    },
+    {
+      "shape": "7x14x27",
+      "format": [
+        7,
+        14,
+        27
+      ],
+      "rank": 1671,
+      "class": "Q",
+      "scheme_path": "schemes/7x14x27_m1671_Q.json.gz",
+      "mode": "any",
+      "s1_dims": [
+        2,
+        3,
+        7
+      ],
+      "s1_rank": 35,
+      "s1_relpath": "schemes/results/serendipitous_base/2x3x7_m35_c2aaabd19689841caf8b366aac103d35488a2625_ZT.json",
+      "s2_dims": [
+        7,
+        9,
+        1
+      ],
+      "s2_rank": 63,
+      "s2_relpath": "naive",
+      "bud_groups": 16,
+      "s3_substitutions": [
+        {
+          "axis": "U",
+          "bud_size": 3,
+          "s3_dims": [
+            7,
+            9,
+            3
+          ],
+          "s3_rank": 141,
+          "s3_relpath": "schemes/results/ZT/3x7x9_m141_ZT.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 3,
+          "s3_dims": [
+            7,
+            9,
+            3
+          ],
+          "s3_rank": 141,
+          "s3_relpath": "schemes/results/ZT/3x7x9_m141_ZT.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 3,
+          "s3_dims": [
+            7,
+            9,
+            3
+          ],
+          "s3_rank": 141,
+          "s3_relpath": "schemes/results/ZT/3x7x9_m141_ZT.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            7,
+            9,
+            2
+          ],
+          "s3_rank": 96,
+          "s3_relpath": "schemes/known/avivorly/2x7x9_m96_Q.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            7,
+            9,
+            2
+          ],
+          "s3_rank": 96,
+          "s3_relpath": "schemes/known/avivorly/2x7x9_m96_Q.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            7,
+            9,
+            2
+          ],
+          "s3_rank": 96,
+          "s3_relpath": "schemes/known/avivorly/2x7x9_m96_Q.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            7,
+            9,
+            2
+          ],
+          "s3_rank": 96,
+          "s3_relpath": "schemes/known/avivorly/2x7x9_m96_Q.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            7,
+            9,
+            2
+          ],
+          "s3_rank": 96,
+          "s3_relpath": "schemes/known/avivorly/2x7x9_m96_Q.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            7,
+            9,
+            2
+          ],
+          "s3_rank": 96,
+          "s3_relpath": "schemes/known/avivorly/2x7x9_m96_Q.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            7,
+            9,
+            2
+          ],
+          "s3_rank": 96,
+          "s3_relpath": "schemes/known/avivorly/2x7x9_m96_Q.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            7,
+            9,
+            2
+          ],
+          "s3_rank": 96,
+          "s3_relpath": "schemes/known/avivorly/2x7x9_m96_Q.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            7,
+            9,
+            2
+          ],
+          "s3_rank": 96,
+          "s3_relpath": "schemes/known/avivorly/2x7x9_m96_Q.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            7,
+            9,
+            2
+          ],
+          "s3_rank": 96,
+          "s3_relpath": "schemes/known/avivorly/2x7x9_m96_Q.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            7,
+            9,
+            2
+          ],
+          "s3_rank": 96,
+          "s3_relpath": "schemes/known/avivorly/2x7x9_m96_Q.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            7,
+            9,
+            2
+          ],
+          "s3_rank": 96,
+          "s3_relpath": "schemes/known/avivorly/2x7x9_m96_Q.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            7,
+            9,
+            2
+          ],
+          "s3_rank": 96,
+          "s3_relpath": "schemes/known/avivorly/2x7x9_m96_Q.json"
+        }
+      ]
+    },
+    {
+      "shape": "7x16x32",
+      "format": [
+        7,
+        16,
+        32
+      ],
+      "rank": 2208,
+      "class": "Q",
+      "scheme_path": "schemes/7x16x32_m2208_Q.json.gz",
+      "mode": "any",
+      "s1_dims": [
+        2,
+        4,
+        7
+      ],
+      "s1_rank": 46,
+      "s1_relpath": "schemes/results/serendipitous_base/2x4x7_m46_e09c7dfeefbf3e287bf654d7e50748a9bc31fb2b_ZT.json",
+      "s2_dims": [
+        8,
+        8,
+        1
+      ],
+      "s2_rank": 64,
+      "s2_relpath": "naive",
+      "bud_groups": 23,
+      "s3_substitutions": [
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            8,
+            8,
+            2
+          ],
+          "s3_rank": 96,
+          "s3_relpath": "schemes/known/avivorly/2x8x8_m96_Q.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            8,
+            8,
+            2
+          ],
+          "s3_rank": 96,
+          "s3_relpath": "schemes/known/avivorly/2x8x8_m96_Q.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            8,
+            8,
+            2
+          ],
+          "s3_rank": 96,
+          "s3_relpath": "schemes/known/avivorly/2x8x8_m96_Q.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            8,
+            8,
+            2
+          ],
+          "s3_rank": 96,
+          "s3_relpath": "schemes/known/avivorly/2x8x8_m96_Q.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            8,
+            8,
+            2
+          ],
+          "s3_rank": 96,
+          "s3_relpath": "schemes/known/avivorly/2x8x8_m96_Q.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            8,
+            8,
+            2
+          ],
+          "s3_rank": 96,
+          "s3_relpath": "schemes/known/avivorly/2x8x8_m96_Q.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            8,
+            8,
+            2
+          ],
+          "s3_rank": 96,
+          "s3_relpath": "schemes/known/avivorly/2x8x8_m96_Q.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            8,
+            8,
+            2
+          ],
+          "s3_rank": 96,
+          "s3_relpath": "schemes/known/avivorly/2x8x8_m96_Q.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            8,
+            8,
+            2
+          ],
+          "s3_rank": 96,
+          "s3_relpath": "schemes/known/avivorly/2x8x8_m96_Q.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            8,
+            8,
+            2
+          ],
+          "s3_rank": 96,
+          "s3_relpath": "schemes/known/avivorly/2x8x8_m96_Q.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            8,
+            8,
+            2
+          ],
+          "s3_rank": 96,
+          "s3_relpath": "schemes/known/avivorly/2x8x8_m96_Q.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            8,
+            8,
+            2
+          ],
+          "s3_rank": 96,
+          "s3_relpath": "schemes/known/avivorly/2x8x8_m96_Q.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            8,
+            8,
+            2
+          ],
+          "s3_rank": 96,
+          "s3_relpath": "schemes/known/avivorly/2x8x8_m96_Q.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            8,
+            8,
+            2
+          ],
+          "s3_rank": 96,
+          "s3_relpath": "schemes/known/avivorly/2x8x8_m96_Q.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            8,
+            8,
+            2
+          ],
+          "s3_rank": 96,
+          "s3_relpath": "schemes/known/avivorly/2x8x8_m96_Q.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            8,
+            8,
+            2
+          ],
+          "s3_rank": 96,
+          "s3_relpath": "schemes/known/avivorly/2x8x8_m96_Q.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            8,
+            8,
+            2
+          ],
+          "s3_rank": 96,
+          "s3_relpath": "schemes/known/avivorly/2x8x8_m96_Q.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            8,
+            8,
+            2
+          ],
+          "s3_rank": 96,
+          "s3_relpath": "schemes/known/avivorly/2x8x8_m96_Q.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            8,
+            8,
+            2
+          ],
+          "s3_rank": 96,
+          "s3_relpath": "schemes/known/avivorly/2x8x8_m96_Q.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            8,
+            8,
+            2
+          ],
+          "s3_rank": 96,
+          "s3_relpath": "schemes/known/avivorly/2x8x8_m96_Q.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            8,
+            8,
+            2
+          ],
+          "s3_rank": 96,
+          "s3_relpath": "schemes/known/avivorly/2x8x8_m96_Q.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            8,
+            8,
+            2
+          ],
+          "s3_rank": 96,
+          "s3_relpath": "schemes/known/avivorly/2x8x8_m96_Q.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            8,
+            8,
+            2
+          ],
+          "s3_rank": 96,
+          "s3_relpath": "schemes/known/avivorly/2x8x8_m96_Q.json"
+        }
+      ]
+    },
+    {
+      "shape": "4x21x26",
+      "format": [
+        4,
+        21,
+        26
+      ],
+      "rank": 1385,
+      "class": "Z",
+      "scheme_path": "schemes/4x21x26_m1385_Z.json.gz",
+      "mode": "Z",
+      "s1_dims": [
+        2,
+        3,
+        13
+      ],
+      "s1_rank": 65,
+      "s1_relpath": "schemes/results/serendipitous_base/2x3x13_m65_2b88a550754ac2a735e80753e43ccef3b3d8c8e6_ZT.json",
+      "s2_dims": [
+        2,
+        7,
+        2
+      ],
+      "s2_rank": 25,
+      "s2_relpath": "schemes/results/serendipitous_base/2x2x7_m25_ba1e7b672e2091b5e1ab9358893b60b34a271196_ZT.json",
+      "bud_groups": 16,
+      "s3_substitutions": [
+        {
+          "axis": "U",
+          "bud_size": 4,
+          "s3_dims": [
+            2,
+            7,
+            8
+          ],
+          "s3_rank": 85,
+          "s3_relpath": "schemes/known/avivorly/2x7x8_m85_Z.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 4,
+          "s3_dims": [
+            2,
+            7,
+            8
+          ],
+          "s3_rank": 85,
+          "s3_relpath": "schemes/known/avivorly/2x7x8_m85_Z.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 4,
+          "s3_dims": [
+            2,
+            7,
+            8
+          ],
+          "s3_rank": 85,
+          "s3_relpath": "schemes/known/avivorly/2x7x8_m85_Z.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 4,
+          "s3_dims": [
+            2,
+            7,
+            8
+          ],
+          "s3_rank": 85,
+          "s3_relpath": "schemes/known/avivorly/2x7x8_m85_Z.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 4,
+          "s3_dims": [
+            2,
+            7,
+            8
+          ],
+          "s3_rank": 85,
+          "s3_relpath": "schemes/known/avivorly/2x7x8_m85_Z.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 4,
+          "s3_dims": [
+            2,
+            7,
+            8
+          ],
+          "s3_rank": 85,
+          "s3_relpath": "schemes/known/avivorly/2x7x8_m85_Z.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 4,
+          "s3_dims": [
+            2,
+            7,
+            8
+          ],
+          "s3_rank": 85,
+          "s3_relpath": "schemes/known/avivorly/2x7x8_m85_Z.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 4,
+          "s3_dims": [
+            2,
+            7,
+            8
+          ],
+          "s3_rank": 85,
+          "s3_relpath": "schemes/known/avivorly/2x7x8_m85_Z.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 4,
+          "s3_dims": [
+            2,
+            7,
+            8
+          ],
+          "s3_rank": 85,
+          "s3_relpath": "schemes/known/avivorly/2x7x8_m85_Z.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 4,
+          "s3_dims": [
+            2,
+            7,
+            8
+          ],
+          "s3_rank": 85,
+          "s3_relpath": "schemes/known/avivorly/2x7x8_m85_Z.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 4,
+          "s3_dims": [
+            2,
+            7,
+            8
+          ],
+          "s3_rank": 85,
+          "s3_relpath": "schemes/known/avivorly/2x7x8_m85_Z.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 4,
+          "s3_dims": [
+            2,
+            7,
+            8
+          ],
+          "s3_rank": 85,
+          "s3_relpath": "schemes/known/avivorly/2x7x8_m85_Z.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 4,
+          "s3_dims": [
+            2,
+            7,
+            8
+          ],
+          "s3_rank": 85,
+          "s3_relpath": "schemes/known/avivorly/2x7x8_m85_Z.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 4,
+          "s3_dims": [
+            2,
+            7,
+            8
+          ],
+          "s3_rank": 85,
+          "s3_relpath": "schemes/known/avivorly/2x7x8_m85_Z.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 4,
+          "s3_dims": [
+            2,
+            7,
+            8
+          ],
+          "s3_rank": 85,
+          "s3_relpath": "schemes/known/avivorly/2x7x8_m85_Z.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 4,
+          "s3_dims": [
+            2,
+            7,
+            8
+          ],
+          "s3_rank": 85,
+          "s3_relpath": "schemes/known/avivorly/2x7x8_m85_Z.json"
+        }
+      ]
+    },
+    {
+      "shape": "7x16x27",
+      "format": [
+        7,
+        16,
+        27
+      ],
+      "rank": 1890,
+      "class": "Q",
+      "scheme_path": "schemes/7x16x27_m1890_Q.json.gz",
+      "mode": "any",
+      "s1_dims": [
+        2,
+        3,
+        7
+      ],
+      "s1_rank": 35,
+      "s1_relpath": "schemes/results/serendipitous_base/2x3x7_m35_c2aaabd19689841caf8b366aac103d35488a2625_ZT.json",
+      "s2_dims": [
+        8,
+        9,
+        1
+      ],
+      "s2_rank": 72,
+      "s2_relpath": "naive",
+      "bud_groups": 16,
+      "s3_substitutions": [
+        {
+          "axis": "U",
+          "bud_size": 3,
+          "s3_dims": [
+            8,
+            9,
+            3
+          ],
+          "s3_rank": 162,
+          "s3_relpath": "schemes/known/avivorly/3x8x9_m162_Z.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 3,
+          "s3_dims": [
+            8,
+            9,
+            3
+          ],
+          "s3_rank": 162,
+          "s3_relpath": "schemes/known/avivorly/3x8x9_m162_Z.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 3,
+          "s3_dims": [
+            8,
+            9,
+            3
+          ],
+          "s3_rank": 162,
+          "s3_relpath": "schemes/known/avivorly/3x8x9_m162_Z.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            8,
+            9,
+            2
+          ],
+          "s3_rank": 108,
+          "s3_relpath": "schemes/known/avivorly/2x8x9_m108_Q.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            8,
+            9,
+            2
+          ],
+          "s3_rank": 108,
+          "s3_relpath": "schemes/known/avivorly/2x8x9_m108_Q.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            8,
+            9,
+            2
+          ],
+          "s3_rank": 108,
+          "s3_relpath": "schemes/known/avivorly/2x8x9_m108_Q.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            8,
+            9,
+            2
+          ],
+          "s3_rank": 108,
+          "s3_relpath": "schemes/known/avivorly/2x8x9_m108_Q.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            8,
+            9,
+            2
+          ],
+          "s3_rank": 108,
+          "s3_relpath": "schemes/known/avivorly/2x8x9_m108_Q.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            8,
+            9,
+            2
+          ],
+          "s3_rank": 108,
+          "s3_relpath": "schemes/known/avivorly/2x8x9_m108_Q.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            8,
+            9,
+            2
+          ],
+          "s3_rank": 108,
+          "s3_relpath": "schemes/known/avivorly/2x8x9_m108_Q.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            8,
+            9,
+            2
+          ],
+          "s3_rank": 108,
+          "s3_relpath": "schemes/known/avivorly/2x8x9_m108_Q.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            8,
+            9,
+            2
+          ],
+          "s3_rank": 108,
+          "s3_relpath": "schemes/known/avivorly/2x8x9_m108_Q.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            8,
+            9,
+            2
+          ],
+          "s3_rank": 108,
+          "s3_relpath": "schemes/known/avivorly/2x8x9_m108_Q.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            8,
+            9,
+            2
+          ],
+          "s3_rank": 108,
+          "s3_relpath": "schemes/known/avivorly/2x8x9_m108_Q.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            8,
+            9,
+            2
+          ],
+          "s3_rank": 108,
+          "s3_relpath": "schemes/known/avivorly/2x8x9_m108_Q.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            8,
+            9,
+            2
+          ],
+          "s3_rank": 108,
+          "s3_relpath": "schemes/known/avivorly/2x8x9_m108_Q.json"
+        }
+      ]
+    },
+    {
+      "shape": "7x16x28",
+      "format": [
+        7,
+        16,
+        28
+      ],
+      "rank": 1955,
+      "class": "Z",
+      "scheme_path": "schemes/7x16x28_m1955_Z.json.gz",
+      "mode": "Z",
+      "s1_dims": [
+        2,
+        4,
+        7
+      ],
+      "s1_rank": 46,
+      "s1_relpath": "schemes/results/serendipitous_base/2x4x7_m46_e09c7dfeefbf3e287bf654d7e50748a9bc31fb2b_ZT.json",
+      "s2_dims": [
+        8,
+        7,
+        1
+      ],
+      "s2_rank": 56,
+      "s2_relpath": "naive",
+      "bud_groups": 23,
+      "s3_substitutions": [
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            8,
+            7,
+            2
+          ],
+          "s3_rank": 85,
+          "s3_relpath": "schemes/known/avivorly/2x7x8_m85_Z.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            8,
+            7,
+            2
+          ],
+          "s3_rank": 85,
+          "s3_relpath": "schemes/known/avivorly/2x7x8_m85_Z.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            8,
+            7,
+            2
+          ],
+          "s3_rank": 85,
+          "s3_relpath": "schemes/known/avivorly/2x7x8_m85_Z.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            8,
+            7,
+            2
+          ],
+          "s3_rank": 85,
+          "s3_relpath": "schemes/known/avivorly/2x7x8_m85_Z.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            8,
+            7,
+            2
+          ],
+          "s3_rank": 85,
+          "s3_relpath": "schemes/known/avivorly/2x7x8_m85_Z.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            8,
+            7,
+            2
+          ],
+          "s3_rank": 85,
+          "s3_relpath": "schemes/known/avivorly/2x7x8_m85_Z.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            8,
+            7,
+            2
+          ],
+          "s3_rank": 85,
+          "s3_relpath": "schemes/known/avivorly/2x7x8_m85_Z.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            8,
+            7,
+            2
+          ],
+          "s3_rank": 85,
+          "s3_relpath": "schemes/known/avivorly/2x7x8_m85_Z.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            8,
+            7,
+            2
+          ],
+          "s3_rank": 85,
+          "s3_relpath": "schemes/known/avivorly/2x7x8_m85_Z.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            8,
+            7,
+            2
+          ],
+          "s3_rank": 85,
+          "s3_relpath": "schemes/known/avivorly/2x7x8_m85_Z.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            8,
+            7,
+            2
+          ],
+          "s3_rank": 85,
+          "s3_relpath": "schemes/known/avivorly/2x7x8_m85_Z.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            8,
+            7,
+            2
+          ],
+          "s3_rank": 85,
+          "s3_relpath": "schemes/known/avivorly/2x7x8_m85_Z.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            8,
+            7,
+            2
+          ],
+          "s3_rank": 85,
+          "s3_relpath": "schemes/known/avivorly/2x7x8_m85_Z.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            8,
+            7,
+            2
+          ],
+          "s3_rank": 85,
+          "s3_relpath": "schemes/known/avivorly/2x7x8_m85_Z.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            8,
+            7,
+            2
+          ],
+          "s3_rank": 85,
+          "s3_relpath": "schemes/known/avivorly/2x7x8_m85_Z.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            8,
+            7,
+            2
+          ],
+          "s3_rank": 85,
+          "s3_relpath": "schemes/known/avivorly/2x7x8_m85_Z.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            8,
+            7,
+            2
+          ],
+          "s3_rank": 85,
+          "s3_relpath": "schemes/known/avivorly/2x7x8_m85_Z.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            8,
+            7,
+            2
+          ],
+          "s3_rank": 85,
+          "s3_relpath": "schemes/known/avivorly/2x7x8_m85_Z.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            8,
+            7,
+            2
+          ],
+          "s3_rank": 85,
+          "s3_relpath": "schemes/known/avivorly/2x7x8_m85_Z.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            8,
+            7,
+            2
+          ],
+          "s3_rank": 85,
+          "s3_relpath": "schemes/known/avivorly/2x7x8_m85_Z.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            8,
+            7,
+            2
+          ],
+          "s3_rank": 85,
+          "s3_relpath": "schemes/known/avivorly/2x7x8_m85_Z.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            8,
+            7,
+            2
+          ],
+          "s3_rank": 85,
+          "s3_relpath": "schemes/known/avivorly/2x7x8_m85_Z.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            8,
+            7,
+            2
+          ],
+          "s3_rank": 85,
+          "s3_relpath": "schemes/known/avivorly/2x7x8_m85_Z.json"
+        }
+      ]
+    },
+    {
+      "shape": "3x21x32",
+      "format": [
+        3,
+        21,
+        32
+      ],
+      "rank": 1466,
+      "class": "Z",
+      "scheme_path": "schemes/3x21x32_m1466_Z.json.gz",
+      "mode": "Z",
+      "s1_dims": [
+        3,
+        3,
+        4
+      ],
+      "s1_rank": 31,
+      "s1_relpath": "schemes/results/serendipitous_base/3x3x4_m31_f58644ff6cbc35700f4dbafba8ff056cb2b45881_ZT.json",
+      "s2_dims": [
+        1,
+        7,
+        8
+      ],
+      "s2_rank": 56,
+      "s2_relpath": "naive",
+      "bud_groups": 10,
+      "s3_substitutions": [
+        {
+          "axis": "V",
+          "bud_size": 2,
+          "s3_dims": [
+            2,
+            7,
+            8
+          ],
+          "s3_rank": 85,
+          "s3_relpath": "schemes/known/avivorly/2x7x8_m85_Z.json"
+        },
+        {
+          "axis": "V",
+          "bud_size": 2,
+          "s3_dims": [
+            2,
+            7,
+            8
+          ],
+          "s3_rank": 85,
+          "s3_relpath": "schemes/known/avivorly/2x7x8_m85_Z.json"
+        },
+        {
+          "axis": "V",
+          "bud_size": 2,
+          "s3_dims": [
+            2,
+            7,
+            8
+          ],
+          "s3_rank": 85,
+          "s3_relpath": "schemes/known/avivorly/2x7x8_m85_Z.json"
+        },
+        {
+          "axis": "V",
+          "bud_size": 2,
+          "s3_dims": [
+            2,
+            7,
+            8
+          ],
+          "s3_rank": 85,
+          "s3_relpath": "schemes/known/avivorly/2x7x8_m85_Z.json"
+        },
+        {
+          "axis": "V",
+          "bud_size": 2,
+          "s3_dims": [
+            2,
+            7,
+            8
+          ],
+          "s3_rank": 85,
+          "s3_relpath": "schemes/known/avivorly/2x7x8_m85_Z.json"
+        },
+        {
+          "axis": "V",
+          "bud_size": 2,
+          "s3_dims": [
+            2,
+            7,
+            8
+          ],
+          "s3_rank": 85,
+          "s3_relpath": "schemes/known/avivorly/2x7x8_m85_Z.json"
+        },
+        {
+          "axis": "V",
+          "bud_size": 2,
+          "s3_dims": [
+            2,
+            7,
+            8
+          ],
+          "s3_rank": 85,
+          "s3_relpath": "schemes/known/avivorly/2x7x8_m85_Z.json"
+        },
+        {
+          "axis": "V",
+          "bud_size": 2,
+          "s3_dims": [
+            2,
+            7,
+            8
+          ],
+          "s3_rank": 85,
+          "s3_relpath": "schemes/known/avivorly/2x7x8_m85_Z.json"
+        },
+        {
+          "axis": "V",
+          "bud_size": 2,
+          "s3_dims": [
+            2,
+            7,
+            8
+          ],
+          "s3_rank": 85,
+          "s3_relpath": "schemes/known/avivorly/2x7x8_m85_Z.json"
+        },
+        {
+          "axis": "V",
+          "bud_size": 2,
+          "s3_dims": [
+            2,
+            7,
+            8
+          ],
+          "s3_rank": 85,
+          "s3_relpath": "schemes/known/avivorly/2x7x8_m85_Z.json"
+        }
+      ]
+    },
+    {
+      "shape": "4x24x26",
+      "format": [
+        4,
+        24,
+        26
+      ],
+      "rank": 1560,
+      "class": "Q",
+      "scheme_path": "schemes/4x24x26_m1560_Q.json.gz",
+      "mode": "any",
+      "s1_dims": [
+        2,
+        3,
+        13
+      ],
+      "s1_rank": 65,
+      "s1_relpath": "schemes/results/serendipitous_base/2x3x13_m65_2b88a550754ac2a735e80753e43ccef3b3d8c8e6_ZT.json",
+      "s2_dims": [
+        2,
+        8,
+        2
+      ],
+      "s2_rank": 28,
+      "s2_relpath": "schemes/results/serendipitous_base/2x2x8_m28_506855793a06125ebc945b0f848679adb7a9fb76_ZT.json",
+      "bud_groups": 16,
+      "s3_substitutions": [
+        {
+          "axis": "U",
+          "bud_size": 5,
+          "s3_dims": [
+            2,
+            8,
+            10
+          ],
+          "s3_rank": 120,
+          "s3_relpath": "schemes/known/avivorly/2x8x10_m120_Z.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 4,
+          "s3_dims": [
+            2,
+            8,
+            8
+          ],
+          "s3_rank": 96,
+          "s3_relpath": "schemes/known/avivorly/2x8x8_m96_Q.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 4,
+          "s3_dims": [
+            2,
+            8,
+            8
+          ],
+          "s3_rank": 96,
+          "s3_relpath": "schemes/known/avivorly/2x8x8_m96_Q.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 4,
+          "s3_dims": [
+            2,
+            8,
+            8
+          ],
+          "s3_rank": 96,
+          "s3_relpath": "schemes/known/avivorly/2x8x8_m96_Q.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 4,
+          "s3_dims": [
+            2,
+            8,
+            8
+          ],
+          "s3_rank": 96,
+          "s3_relpath": "schemes/known/avivorly/2x8x8_m96_Q.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 4,
+          "s3_dims": [
+            2,
+            8,
+            8
+          ],
+          "s3_rank": 96,
+          "s3_relpath": "schemes/known/avivorly/2x8x8_m96_Q.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 4,
+          "s3_dims": [
+            2,
+            8,
+            8
+          ],
+          "s3_rank": 96,
+          "s3_relpath": "schemes/known/avivorly/2x8x8_m96_Q.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 4,
+          "s3_dims": [
+            2,
+            8,
+            8
+          ],
+          "s3_rank": 96,
+          "s3_relpath": "schemes/known/avivorly/2x8x8_m96_Q.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 4,
+          "s3_dims": [
+            2,
+            8,
+            8
+          ],
+          "s3_rank": 96,
+          "s3_relpath": "schemes/known/avivorly/2x8x8_m96_Q.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 4,
+          "s3_dims": [
+            2,
+            8,
+            8
+          ],
+          "s3_rank": 96,
+          "s3_relpath": "schemes/known/avivorly/2x8x8_m96_Q.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 4,
+          "s3_dims": [
+            2,
+            8,
+            8
+          ],
+          "s3_rank": 96,
+          "s3_relpath": "schemes/known/avivorly/2x8x8_m96_Q.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 4,
+          "s3_dims": [
+            2,
+            8,
+            8
+          ],
+          "s3_rank": 96,
+          "s3_relpath": "schemes/known/avivorly/2x8x8_m96_Q.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 4,
+          "s3_dims": [
+            2,
+            8,
+            8
+          ],
+          "s3_rank": 96,
+          "s3_relpath": "schemes/known/avivorly/2x8x8_m96_Q.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 4,
+          "s3_dims": [
+            2,
+            8,
+            8
+          ],
+          "s3_rank": 96,
+          "s3_relpath": "schemes/known/avivorly/2x8x8_m96_Q.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 4,
+          "s3_dims": [
+            2,
+            8,
+            8
+          ],
+          "s3_rank": 96,
+          "s3_relpath": "schemes/known/avivorly/2x8x8_m96_Q.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 4,
+          "s3_dims": [
+            2,
+            8,
+            8
+          ],
+          "s3_rank": 96,
+          "s3_relpath": "schemes/known/avivorly/2x8x8_m96_Q.json"
+        }
+      ]
+    },
+    {
+      "shape": "4x22x30",
+      "format": [
+        4,
+        22,
+        30
+      ],
+      "rank": 1668,
+      "class": "Q",
+      "scheme_path": "schemes/4x22x30_m1668_Q.json.gz",
+      "mode": "any",
+      "s1_dims": [
+        2,
+        3,
+        11
+      ],
+      "s1_rank": 55,
+      "s1_relpath": "schemes/results/serendipitous_base/2x3x11_m55_f7a29b60b3ee95731f3ec225b60801d785b2e0cf_ZT.json",
+      "s2_dims": [
+        2,
+        10,
+        2
+      ],
+      "s2_rank": 35,
+      "s2_relpath": "schemes/results/serendipitous_base/2x2x10_m35_345e170badac177dc04a57b8234798c8774be919_ZT.json",
+      "bud_groups": 16,
+      "s3_substitutions": [
+        {
+          "axis": "U",
+          "bud_size": 4,
+          "s3_dims": [
+            2,
+            10,
+            8
+          ],
+          "s3_rank": 120,
+          "s3_relpath": "schemes/known/avivorly/2x8x10_m120_Z.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 4,
+          "s3_dims": [
+            2,
+            10,
+            8
+          ],
+          "s3_rank": 120,
+          "s3_relpath": "schemes/known/avivorly/2x8x10_m120_Z.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 4,
+          "s3_dims": [
+            2,
+            10,
+            8
+          ],
+          "s3_rank": 120,
+          "s3_relpath": "schemes/known/avivorly/2x8x10_m120_Z.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 4,
+          "s3_dims": [
+            2,
+            10,
+            8
+          ],
+          "s3_rank": 120,
+          "s3_relpath": "schemes/known/avivorly/2x8x10_m120_Z.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 4,
+          "s3_dims": [
+            2,
+            10,
+            8
+          ],
+          "s3_rank": 120,
+          "s3_relpath": "schemes/known/avivorly/2x8x10_m120_Z.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 4,
+          "s3_dims": [
+            2,
+            10,
+            8
+          ],
+          "s3_rank": 120,
+          "s3_relpath": "schemes/known/avivorly/2x8x10_m120_Z.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 4,
+          "s3_dims": [
+            2,
+            10,
+            8
+          ],
+          "s3_rank": 120,
+          "s3_relpath": "schemes/known/avivorly/2x8x10_m120_Z.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 4,
+          "s3_dims": [
+            2,
+            10,
+            8
+          ],
+          "s3_rank": 120,
+          "s3_relpath": "schemes/known/avivorly/2x8x10_m120_Z.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 3,
+          "s3_dims": [
+            2,
+            10,
+            6
+          ],
+          "s3_rank": 92,
+          "s3_relpath": "schemes/known/avivorly/2x6x10_m92_Q.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 3,
+          "s3_dims": [
+            2,
+            10,
+            6
+          ],
+          "s3_rank": 92,
+          "s3_relpath": "schemes/known/avivorly/2x6x10_m92_Q.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 3,
+          "s3_dims": [
+            2,
+            10,
+            6
+          ],
+          "s3_rank": 92,
+          "s3_relpath": "schemes/known/avivorly/2x6x10_m92_Q.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 3,
+          "s3_dims": [
+            2,
+            10,
+            6
+          ],
+          "s3_rank": 92,
+          "s3_relpath": "schemes/known/avivorly/2x6x10_m92_Q.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 3,
+          "s3_dims": [
+            2,
+            10,
+            6
+          ],
+          "s3_rank": 92,
+          "s3_relpath": "schemes/known/avivorly/2x6x10_m92_Q.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 3,
+          "s3_dims": [
+            2,
+            10,
+            6
+          ],
+          "s3_rank": 92,
+          "s3_relpath": "schemes/known/avivorly/2x6x10_m92_Q.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 3,
+          "s3_dims": [
+            2,
+            10,
+            6
+          ],
+          "s3_rank": 92,
+          "s3_relpath": "schemes/known/avivorly/2x6x10_m92_Q.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            2,
+            10,
+            4
+          ],
+          "s3_rank": 64,
+          "s3_relpath": "schemes/results/ZT/2x4x10_m64_ZT.json"
+        }
+      ]
+    },
+    {
+      "shape": "6x21x27",
+      "format": [
+        6,
+        21,
+        27
+      ],
+      "rank": 2070,
+      "class": "Z",
+      "scheme_path": "schemes/6x21x27_m2070_Z.json.gz",
+      "mode": "ZT",
+      "s1_dims": [
+        3,
+        3,
+        9
+      ],
+      "s1_rank": 63,
+      "s1_relpath": "schemes/results/naive_addition_reduced_ZT/3x3x9_m63_c411_ZT.json",
+      "s2_dims": [
+        7,
+        2,
+        3
+      ],
+      "s2_rank": 35,
+      "s2_relpath": "schemes/results/ZT/2x3x7_m35_ZT.json",
+      "bud_groups": 27,
+      "s3_substitutions": [
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            7,
+            2,
+            6
+          ],
+          "s3_rank": 65,
+          "s3_relpath": "schemes/results/ZT/2x6x7_m65_ZT.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            7,
+            2,
+            6
+          ],
+          "s3_rank": 65,
+          "s3_relpath": "schemes/results/ZT/2x6x7_m65_ZT.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            7,
+            2,
+            6
+          ],
+          "s3_rank": 65,
+          "s3_relpath": "schemes/results/ZT/2x6x7_m65_ZT.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            7,
+            2,
+            6
+          ],
+          "s3_rank": 65,
+          "s3_relpath": "schemes/results/ZT/2x6x7_m65_ZT.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            7,
+            2,
+            6
+          ],
+          "s3_rank": 65,
+          "s3_relpath": "schemes/results/ZT/2x6x7_m65_ZT.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            7,
+            2,
+            6
+          ],
+          "s3_rank": 65,
+          "s3_relpath": "schemes/results/ZT/2x6x7_m65_ZT.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            7,
+            2,
+            6
+          ],
+          "s3_rank": 65,
+          "s3_relpath": "schemes/results/ZT/2x6x7_m65_ZT.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            7,
+            2,
+            6
+          ],
+          "s3_rank": 65,
+          "s3_relpath": "schemes/results/ZT/2x6x7_m65_ZT.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            7,
+            2,
+            6
+          ],
+          "s3_rank": 65,
+          "s3_relpath": "schemes/results/ZT/2x6x7_m65_ZT.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            7,
+            2,
+            6
+          ],
+          "s3_rank": 65,
+          "s3_relpath": "schemes/results/ZT/2x6x7_m65_ZT.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            7,
+            2,
+            6
+          ],
+          "s3_rank": 65,
+          "s3_relpath": "schemes/results/ZT/2x6x7_m65_ZT.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            7,
+            2,
+            6
+          ],
+          "s3_rank": 65,
+          "s3_relpath": "schemes/results/ZT/2x6x7_m65_ZT.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            7,
+            2,
+            6
+          ],
+          "s3_rank": 65,
+          "s3_relpath": "schemes/results/ZT/2x6x7_m65_ZT.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            7,
+            2,
+            6
+          ],
+          "s3_rank": 65,
+          "s3_relpath": "schemes/results/ZT/2x6x7_m65_ZT.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            7,
+            2,
+            6
+          ],
+          "s3_rank": 65,
+          "s3_relpath": "schemes/results/ZT/2x6x7_m65_ZT.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            7,
+            2,
+            6
+          ],
+          "s3_rank": 65,
+          "s3_relpath": "schemes/results/ZT/2x6x7_m65_ZT.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            7,
+            2,
+            6
+          ],
+          "s3_rank": 65,
+          "s3_relpath": "schemes/results/ZT/2x6x7_m65_ZT.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            7,
+            2,
+            6
+          ],
+          "s3_rank": 65,
+          "s3_relpath": "schemes/results/ZT/2x6x7_m65_ZT.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            7,
+            2,
+            6
+          ],
+          "s3_rank": 65,
+          "s3_relpath": "schemes/results/ZT/2x6x7_m65_ZT.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            7,
+            2,
+            6
+          ],
+          "s3_rank": 65,
+          "s3_relpath": "schemes/results/ZT/2x6x7_m65_ZT.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            7,
+            2,
+            6
+          ],
+          "s3_rank": 65,
+          "s3_relpath": "schemes/results/ZT/2x6x7_m65_ZT.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            7,
+            2,
+            6
+          ],
+          "s3_rank": 65,
+          "s3_relpath": "schemes/results/ZT/2x6x7_m65_ZT.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            7,
+            2,
+            6
+          ],
+          "s3_rank": 65,
+          "s3_relpath": "schemes/results/ZT/2x6x7_m65_ZT.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            7,
+            2,
+            6
+          ],
+          "s3_rank": 65,
+          "s3_relpath": "schemes/results/ZT/2x6x7_m65_ZT.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            7,
+            2,
+            6
+          ],
+          "s3_rank": 65,
+          "s3_relpath": "schemes/results/ZT/2x6x7_m65_ZT.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            7,
+            2,
+            6
+          ],
+          "s3_rank": 65,
+          "s3_relpath": "schemes/results/ZT/2x6x7_m65_ZT.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            7,
+            2,
+            6
+          ],
+          "s3_rank": 65,
+          "s3_relpath": "schemes/results/ZT/2x6x7_m65_ZT.json"
+        }
+      ]
+    },
+    {
+      "shape": "8x14x32",
+      "format": [
+        8,
+        14,
+        32
+      ],
+      "rank": 2175,
+      "class": "Z",
+      "scheme_path": "schemes/8x14x32_m2175_Z.json.gz",
+      "mode": "Z",
+      "s1_dims": [
+        2,
+        4,
+        8
+      ],
+      "s1_rank": 51,
+      "s1_relpath": "schemes/results/serendipitous_base/2x4x8_m51_4f8823917d1632e9d8a0f24c08bc414f7633f115_ZT.json",
+      "s2_dims": [
+        7,
+        2,
+        4
+      ],
+      "s2_rank": 45,
+      "s2_relpath": "schemes/results/ZT/2x4x7_m45_ZT.json",
+      "bud_groups": 24,
+      "s3_substitutions": [
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            7,
+            2,
+            8
+          ],
+          "s3_rank": 85,
+          "s3_relpath": "schemes/known/avivorly/2x7x8_m85_Z.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            7,
+            2,
+            8
+          ],
+          "s3_rank": 85,
+          "s3_relpath": "schemes/known/avivorly/2x7x8_m85_Z.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            7,
+            2,
+            8
+          ],
+          "s3_rank": 85,
+          "s3_relpath": "schemes/known/avivorly/2x7x8_m85_Z.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            7,
+            2,
+            8
+          ],
+          "s3_rank": 85,
+          "s3_relpath": "schemes/known/avivorly/2x7x8_m85_Z.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            7,
+            2,
+            8
+          ],
+          "s3_rank": 85,
+          "s3_relpath": "schemes/known/avivorly/2x7x8_m85_Z.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            7,
+            2,
+            8
+          ],
+          "s3_rank": 85,
+          "s3_relpath": "schemes/known/avivorly/2x7x8_m85_Z.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            7,
+            2,
+            8
+          ],
+          "s3_rank": 85,
+          "s3_relpath": "schemes/known/avivorly/2x7x8_m85_Z.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            7,
+            2,
+            8
+          ],
+          "s3_rank": 85,
+          "s3_relpath": "schemes/known/avivorly/2x7x8_m85_Z.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            7,
+            2,
+            8
+          ],
+          "s3_rank": 85,
+          "s3_relpath": "schemes/known/avivorly/2x7x8_m85_Z.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            7,
+            2,
+            8
+          ],
+          "s3_rank": 85,
+          "s3_relpath": "schemes/known/avivorly/2x7x8_m85_Z.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            7,
+            2,
+            8
+          ],
+          "s3_rank": 85,
+          "s3_relpath": "schemes/known/avivorly/2x7x8_m85_Z.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            7,
+            2,
+            8
+          ],
+          "s3_rank": 85,
+          "s3_relpath": "schemes/known/avivorly/2x7x8_m85_Z.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            7,
+            2,
+            8
+          ],
+          "s3_rank": 85,
+          "s3_relpath": "schemes/known/avivorly/2x7x8_m85_Z.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            7,
+            2,
+            8
+          ],
+          "s3_rank": 85,
+          "s3_relpath": "schemes/known/avivorly/2x7x8_m85_Z.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            7,
+            2,
+            8
+          ],
+          "s3_rank": 85,
+          "s3_relpath": "schemes/known/avivorly/2x7x8_m85_Z.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            7,
+            2,
+            8
+          ],
+          "s3_rank": 85,
+          "s3_relpath": "schemes/known/avivorly/2x7x8_m85_Z.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            7,
+            2,
+            8
+          ],
+          "s3_rank": 85,
+          "s3_relpath": "schemes/known/avivorly/2x7x8_m85_Z.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            7,
+            2,
+            8
+          ],
+          "s3_rank": 85,
+          "s3_relpath": "schemes/known/avivorly/2x7x8_m85_Z.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            7,
+            2,
+            8
+          ],
+          "s3_rank": 85,
+          "s3_relpath": "schemes/known/avivorly/2x7x8_m85_Z.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            7,
+            2,
+            8
+          ],
+          "s3_rank": 85,
+          "s3_relpath": "schemes/known/avivorly/2x7x8_m85_Z.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            7,
+            2,
+            8
+          ],
+          "s3_rank": 85,
+          "s3_relpath": "schemes/known/avivorly/2x7x8_m85_Z.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            7,
+            2,
+            8
+          ],
+          "s3_rank": 85,
+          "s3_relpath": "schemes/known/avivorly/2x7x8_m85_Z.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            7,
+            2,
+            8
+          ],
+          "s3_rank": 85,
+          "s3_relpath": "schemes/known/avivorly/2x7x8_m85_Z.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            7,
+            2,
+            8
+          ],
+          "s3_rank": 85,
+          "s3_relpath": "schemes/known/avivorly/2x7x8_m85_Z.json"
+        }
+      ]
+    },
+    {
+      "shape": "4x21x32",
+      "format": [
+        4,
+        21,
+        32
+      ],
+      "rank": 1692,
+      "class": "Z",
+      "scheme_path": "schemes/4x21x32_m1692_Z.json.gz",
+      "mode": "Z",
+      "s1_dims": [
+        2,
+        3,
+        4
+      ],
+      "s1_rank": 20,
+      "s1_relpath": "schemes/results/serendipitous_base/2x3x4_m20_a7b0fa98be6128d1f09ab7d2845c1d4006d4e258_ZT.json",
+      "s2_dims": [
+        2,
+        7,
+        8
+      ],
+      "s2_rank": 85,
+      "s2_relpath": "schemes/known/avivorly/2x7x8_m85_Z.json",
+      "bud_groups": 4,
+      "s3_substitutions": [
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            2,
+            7,
+            16
+          ],
+          "s3_rank": 168,
+          "s3_relpath": "schemes/known/avivorly/2x7x16_m168_Z.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            2,
+            7,
+            16
+          ],
+          "s3_rank": 168,
+          "s3_relpath": "schemes/known/avivorly/2x7x16_m168_Z.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            2,
+            7,
+            16
+          ],
+          "s3_rank": 168,
+          "s3_relpath": "schemes/known/avivorly/2x7x16_m168_Z.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            2,
+            7,
+            16
+          ],
+          "s3_rank": 168,
+          "s3_relpath": "schemes/known/avivorly/2x7x16_m168_Z.json"
+        }
+      ]
+    },
+    {
+      "shape": "4x25x30",
+      "format": [
+        4,
+        25,
+        30
+      ],
+      "rank": 1868,
+      "class": "Q",
+      "scheme_path": "schemes/4x25x30_m1868_Q.json.gz",
+      "mode": "any",
+      "s1_dims": [
+        2,
+        5,
+        5
+      ],
+      "s1_rank": 40,
+      "s1_relpath": "schemes/results/serendipitous_base/2x5x5_m40_399ca970f6f933c14437f3192d72b7f936d20349_ZT.json",
+      "s2_dims": [
+        2,
+        6,
+        5
+      ],
+      "s2_rank": 47,
+      "s2_relpath": "schemes/results/serendipitous_base/2x5x6_m47_5ec0a82ac73bd3bfcc87c60784674ec9d83c136c_Z.json",
+      "bud_groups": 6,
+      "s3_substitutions": [
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            2,
+            6,
+            10
+          ],
+          "s3_rank": 92,
+          "s3_relpath": "schemes/known/avivorly/2x6x10_m92_Q.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            2,
+            6,
+            10
+          ],
+          "s3_rank": 92,
+          "s3_relpath": "schemes/known/avivorly/2x6x10_m92_Q.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            2,
+            6,
+            10
+          ],
+          "s3_rank": 92,
+          "s3_relpath": "schemes/known/avivorly/2x6x10_m92_Q.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            2,
+            6,
+            10
+          ],
+          "s3_rank": 92,
+          "s3_relpath": "schemes/known/avivorly/2x6x10_m92_Q.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            2,
+            6,
+            10
+          ],
+          "s3_rank": 92,
+          "s3_relpath": "schemes/known/avivorly/2x6x10_m92_Q.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            2,
+            6,
+            10
+          ],
+          "s3_rank": 92,
+          "s3_relpath": "schemes/known/avivorly/2x6x10_m92_Q.json"
+        }
+      ]
+    },
+    {
+      "shape": "4x26x32",
+      "format": [
+        4,
+        26,
+        32
+      ],
+      "rank": 2064,
+      "class": "Q",
+      "scheme_path": "schemes/4x26x32_m2064_Q.json.gz",
+      "mode": "any",
+      "s1_dims": [
+        2,
+        4,
+        13
+      ],
+      "s1_rank": 84,
+      "s1_relpath": "schemes/results/serendipitous_base/2x4x13_m84_e0fd00fee2bf6dbf51c5f85cffde8ef15b7d026f_Z.json",
+      "s2_dims": [
+        2,
+        8,
+        2
+      ],
+      "s2_rank": 28,
+      "s2_relpath": "schemes/results/serendipitous_base/2x2x8_m28_506855793a06125ebc945b0f848679adb7a9fb76_ZT.json",
+      "bud_groups": 24,
+      "s3_substitutions": [
+        {
+          "axis": "U",
+          "bud_size": 4,
+          "s3_dims": [
+            2,
+            8,
+            8
+          ],
+          "s3_rank": 96,
+          "s3_relpath": "schemes/known/avivorly/2x8x8_m96_Q.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 4,
+          "s3_dims": [
+            2,
+            8,
+            8
+          ],
+          "s3_rank": 96,
+          "s3_relpath": "schemes/known/avivorly/2x8x8_m96_Q.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 4,
+          "s3_dims": [
+            2,
+            8,
+            8
+          ],
+          "s3_rank": 96,
+          "s3_relpath": "schemes/known/avivorly/2x8x8_m96_Q.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 4,
+          "s3_dims": [
+            2,
+            8,
+            8
+          ],
+          "s3_rank": 96,
+          "s3_relpath": "schemes/known/avivorly/2x8x8_m96_Q.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 4,
+          "s3_dims": [
+            2,
+            8,
+            8
+          ],
+          "s3_rank": 96,
+          "s3_relpath": "schemes/known/avivorly/2x8x8_m96_Q.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 4,
+          "s3_dims": [
+            2,
+            8,
+            8
+          ],
+          "s3_rank": 96,
+          "s3_relpath": "schemes/known/avivorly/2x8x8_m96_Q.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 4,
+          "s3_dims": [
+            2,
+            8,
+            8
+          ],
+          "s3_rank": 96,
+          "s3_relpath": "schemes/known/avivorly/2x8x8_m96_Q.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 4,
+          "s3_dims": [
+            2,
+            8,
+            8
+          ],
+          "s3_rank": 96,
+          "s3_relpath": "schemes/known/avivorly/2x8x8_m96_Q.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 3,
+          "s3_dims": [
+            2,
+            8,
+            6
+          ],
+          "s3_rank": 74,
+          "s3_relpath": "schemes/known/avivorly/2x6x8_m74_Z.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 3,
+          "s3_dims": [
+            2,
+            8,
+            6
+          ],
+          "s3_rank": 74,
+          "s3_relpath": "schemes/known/avivorly/2x6x8_m74_Z.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 3,
+          "s3_dims": [
+            2,
+            8,
+            6
+          ],
+          "s3_rank": 74,
+          "s3_relpath": "schemes/known/avivorly/2x6x8_m74_Z.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 3,
+          "s3_dims": [
+            2,
+            8,
+            6
+          ],
+          "s3_rank": 74,
+          "s3_relpath": "schemes/known/avivorly/2x6x8_m74_Z.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 3,
+          "s3_dims": [
+            2,
+            8,
+            6
+          ],
+          "s3_rank": 74,
+          "s3_relpath": "schemes/known/avivorly/2x6x8_m74_Z.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 3,
+          "s3_dims": [
+            2,
+            8,
+            6
+          ],
+          "s3_rank": 74,
+          "s3_relpath": "schemes/known/avivorly/2x6x8_m74_Z.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 3,
+          "s3_dims": [
+            2,
+            8,
+            6
+          ],
+          "s3_rank": 74,
+          "s3_relpath": "schemes/known/avivorly/2x6x8_m74_Z.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 3,
+          "s3_dims": [
+            2,
+            8,
+            6
+          ],
+          "s3_rank": 74,
+          "s3_relpath": "schemes/known/avivorly/2x6x8_m74_Z.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 3,
+          "s3_dims": [
+            2,
+            8,
+            6
+          ],
+          "s3_rank": 74,
+          "s3_relpath": "schemes/known/avivorly/2x6x8_m74_Z.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 3,
+          "s3_dims": [
+            2,
+            8,
+            6
+          ],
+          "s3_rank": 74,
+          "s3_relpath": "schemes/known/avivorly/2x6x8_m74_Z.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 3,
+          "s3_dims": [
+            2,
+            8,
+            6
+          ],
+          "s3_rank": 74,
+          "s3_relpath": "schemes/known/avivorly/2x6x8_m74_Z.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 3,
+          "s3_dims": [
+            2,
+            8,
+            6
+          ],
+          "s3_rank": 74,
+          "s3_relpath": "schemes/known/avivorly/2x6x8_m74_Z.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 3,
+          "s3_dims": [
+            2,
+            8,
+            6
+          ],
+          "s3_rank": 74,
+          "s3_relpath": "schemes/known/avivorly/2x6x8_m74_Z.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 3,
+          "s3_dims": [
+            2,
+            8,
+            6
+          ],
+          "s3_rank": 74,
+          "s3_relpath": "schemes/known/avivorly/2x6x8_m74_Z.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 3,
+          "s3_dims": [
+            2,
+            8,
+            6
+          ],
+          "s3_rank": 74,
+          "s3_relpath": "schemes/known/avivorly/2x6x8_m74_Z.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 3,
+          "s3_dims": [
+            2,
+            8,
+            6
+          ],
+          "s3_rank": 74,
+          "s3_relpath": "schemes/known/avivorly/2x6x8_m74_Z.json"
+        }
+      ]
+    },
+    {
+      "shape": "4x30x30",
+      "format": [
+        4,
+        30,
+        30
+      ],
+      "rank": 2201,
+      "class": "Q",
+      "scheme_path": "schemes/4x30x30_m2201_Q.json.gz",
+      "mode": "any",
+      "s1_dims": [
+        2,
+        5,
+        6
+      ],
+      "s1_rank": 47,
+      "s1_relpath": "schemes/results/serendipitous_base/2x5x6_m47_5ec0a82ac73bd3bfcc87c60784674ec9d83c136c_Z.json",
+      "s2_dims": [
+        2,
+        6,
+        5
+      ],
+      "s2_rank": 47,
+      "s2_relpath": "schemes/results/serendipitous_base/2x5x6_m47_5ec0a82ac73bd3bfcc87c60784674ec9d83c136c_Z.json",
+      "bud_groups": 4,
+      "s3_substitutions": [
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            2,
+            6,
+            10
+          ],
+          "s3_rank": 92,
+          "s3_relpath": "schemes/known/avivorly/2x6x10_m92_Q.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            2,
+            6,
+            10
+          ],
+          "s3_rank": 92,
+          "s3_relpath": "schemes/known/avivorly/2x6x10_m92_Q.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            2,
+            6,
+            10
+          ],
+          "s3_rank": 92,
+          "s3_relpath": "schemes/known/avivorly/2x6x10_m92_Q.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            2,
+            6,
+            10
+          ],
+          "s3_rank": 92,
+          "s3_relpath": "schemes/known/avivorly/2x6x10_m92_Q.json"
+        }
+      ]
+    },
+    {
+      "shape": "3x27x32",
+      "format": [
+        3,
+        27,
+        32
+      ],
+      "rank": 1872,
+      "class": "Q",
+      "scheme_path": "schemes/3x27x32_m1872_Q.json.gz",
+      "mode": "any",
+      "s1_dims": [
+        3,
+        3,
+        4
+      ],
+      "s1_rank": 31,
+      "s1_relpath": "schemes/results/serendipitous_base/3x3x4_m31_f58644ff6cbc35700f4dbafba8ff056cb2b45881_ZT.json",
+      "s2_dims": [
+        1,
+        9,
+        8
+      ],
+      "s2_rank": 72,
+      "s2_relpath": "naive",
+      "bud_groups": 10,
+      "s3_substitutions": [
+        {
+          "axis": "V",
+          "bud_size": 2,
+          "s3_dims": [
+            2,
+            9,
+            8
+          ],
+          "s3_rank": 108,
+          "s3_relpath": "schemes/known/avivorly/2x8x9_m108_Q.json"
+        },
+        {
+          "axis": "V",
+          "bud_size": 2,
+          "s3_dims": [
+            2,
+            9,
+            8
+          ],
+          "s3_rank": 108,
+          "s3_relpath": "schemes/known/avivorly/2x8x9_m108_Q.json"
+        },
+        {
+          "axis": "V",
+          "bud_size": 2,
+          "s3_dims": [
+            2,
+            9,
+            8
+          ],
+          "s3_rank": 108,
+          "s3_relpath": "schemes/known/avivorly/2x8x9_m108_Q.json"
+        },
+        {
+          "axis": "V",
+          "bud_size": 2,
+          "s3_dims": [
+            2,
+            9,
+            8
+          ],
+          "s3_rank": 108,
+          "s3_relpath": "schemes/known/avivorly/2x8x9_m108_Q.json"
+        },
+        {
+          "axis": "V",
+          "bud_size": 2,
+          "s3_dims": [
+            2,
+            9,
+            8
+          ],
+          "s3_rank": 108,
+          "s3_relpath": "schemes/known/avivorly/2x8x9_m108_Q.json"
+        },
+        {
+          "axis": "V",
+          "bud_size": 2,
+          "s3_dims": [
+            2,
+            9,
+            8
+          ],
+          "s3_rank": 108,
+          "s3_relpath": "schemes/known/avivorly/2x8x9_m108_Q.json"
+        },
+        {
+          "axis": "V",
+          "bud_size": 2,
+          "s3_dims": [
+            2,
+            9,
+            8
+          ],
+          "s3_rank": 108,
+          "s3_relpath": "schemes/known/avivorly/2x8x9_m108_Q.json"
+        },
+        {
+          "axis": "V",
+          "bud_size": 2,
+          "s3_dims": [
+            2,
+            9,
+            8
+          ],
+          "s3_rank": 108,
+          "s3_relpath": "schemes/known/avivorly/2x8x9_m108_Q.json"
+        },
+        {
+          "axis": "V",
+          "bud_size": 2,
+          "s3_dims": [
+            2,
+            9,
+            8
+          ],
+          "s3_rank": 108,
+          "s3_relpath": "schemes/known/avivorly/2x8x9_m108_Q.json"
+        },
+        {
+          "axis": "V",
+          "bud_size": 2,
+          "s3_dims": [
+            2,
+            9,
+            8
+          ],
+          "s3_rank": 108,
+          "s3_relpath": "schemes/known/avivorly/2x8x9_m108_Q.json"
+        }
+      ]
+    },
+    {
+      "shape": "3x18x28",
+      "format": [
+        3,
+        18,
+        28
+      ],
+      "rank": 1112,
+      "class": "Z",
+      "scheme_path": "schemes/3x18x28_m1112_Z.json.gz",
+      "mode": "ZT",
+      "s1_dims": [
+        3,
+        3,
+        4
+      ],
+      "s1_rank": 31,
+      "s1_relpath": "schemes/results/serendipitous_base/3x3x4_m31_f58644ff6cbc35700f4dbafba8ff056cb2b45881_ZT.json",
+      "s2_dims": [
+        1,
+        6,
+        7
+      ],
+      "s2_rank": 42,
+      "s2_relpath": "naive",
+      "bud_groups": 10,
+      "s3_substitutions": [
+        {
+          "axis": "V",
+          "bud_size": 2,
+          "s3_dims": [
+            2,
+            6,
+            7
+          ],
+          "s3_rank": 65,
+          "s3_relpath": "schemes/results/ZT/2x6x7_m65_ZT.json"
+        },
+        {
+          "axis": "V",
+          "bud_size": 2,
+          "s3_dims": [
+            2,
+            6,
+            7
+          ],
+          "s3_rank": 65,
+          "s3_relpath": "schemes/results/ZT/2x6x7_m65_ZT.json"
+        },
+        {
+          "axis": "V",
+          "bud_size": 2,
+          "s3_dims": [
+            2,
+            6,
+            7
+          ],
+          "s3_rank": 65,
+          "s3_relpath": "schemes/results/ZT/2x6x7_m65_ZT.json"
+        },
+        {
+          "axis": "V",
+          "bud_size": 2,
+          "s3_dims": [
+            2,
+            6,
+            7
+          ],
+          "s3_rank": 65,
+          "s3_relpath": "schemes/results/ZT/2x6x7_m65_ZT.json"
+        },
+        {
+          "axis": "V",
+          "bud_size": 2,
+          "s3_dims": [
+            2,
+            6,
+            7
+          ],
+          "s3_rank": 65,
+          "s3_relpath": "schemes/results/ZT/2x6x7_m65_ZT.json"
+        },
+        {
+          "axis": "V",
+          "bud_size": 2,
+          "s3_dims": [
+            2,
+            6,
+            7
+          ],
+          "s3_rank": 65,
+          "s3_relpath": "schemes/results/ZT/2x6x7_m65_ZT.json"
+        },
+        {
+          "axis": "V",
+          "bud_size": 2,
+          "s3_dims": [
+            2,
+            6,
+            7
+          ],
+          "s3_rank": 65,
+          "s3_relpath": "schemes/results/ZT/2x6x7_m65_ZT.json"
+        },
+        {
+          "axis": "V",
+          "bud_size": 2,
+          "s3_dims": [
+            2,
+            6,
+            7
+          ],
+          "s3_rank": 65,
+          "s3_relpath": "schemes/results/ZT/2x6x7_m65_ZT.json"
+        },
+        {
+          "axis": "V",
+          "bud_size": 2,
+          "s3_dims": [
+            2,
+            6,
+            7
+          ],
+          "s3_rank": 65,
+          "s3_relpath": "schemes/results/ZT/2x6x7_m65_ZT.json"
+        },
+        {
+          "axis": "V",
+          "bud_size": 2,
+          "s3_dims": [
+            2,
+            6,
+            7
+          ],
+          "s3_rank": 65,
+          "s3_relpath": "schemes/results/ZT/2x6x7_m65_ZT.json"
+        }
+      ]
+    },
+    {
+      "shape": "3x24x28",
+      "format": [
+        3,
+        24,
+        28
+      ],
+      "rank": 1466,
+      "class": "Z",
+      "scheme_path": "schemes/3x24x28_m1466_Z.json.gz",
+      "mode": "Z",
+      "s1_dims": [
+        3,
+        3,
+        4
+      ],
+      "s1_rank": 31,
+      "s1_relpath": "schemes/results/serendipitous_base/3x3x4_m31_f58644ff6cbc35700f4dbafba8ff056cb2b45881_ZT.json",
+      "s2_dims": [
+        1,
+        8,
+        7
+      ],
+      "s2_rank": 56,
+      "s2_relpath": "naive",
+      "bud_groups": 10,
+      "s3_substitutions": [
+        {
+          "axis": "V",
+          "bud_size": 2,
+          "s3_dims": [
+            2,
+            8,
+            7
+          ],
+          "s3_rank": 85,
+          "s3_relpath": "schemes/known/avivorly/2x7x8_m85_Z.json"
+        },
+        {
+          "axis": "V",
+          "bud_size": 2,
+          "s3_dims": [
+            2,
+            8,
+            7
+          ],
+          "s3_rank": 85,
+          "s3_relpath": "schemes/known/avivorly/2x7x8_m85_Z.json"
+        },
+        {
+          "axis": "V",
+          "bud_size": 2,
+          "s3_dims": [
+            2,
+            8,
+            7
+          ],
+          "s3_rank": 85,
+          "s3_relpath": "schemes/known/avivorly/2x7x8_m85_Z.json"
+        },
+        {
+          "axis": "V",
+          "bud_size": 2,
+          "s3_dims": [
+            2,
+            8,
+            7
+          ],
+          "s3_rank": 85,
+          "s3_relpath": "schemes/known/avivorly/2x7x8_m85_Z.json"
+        },
+        {
+          "axis": "V",
+          "bud_size": 2,
+          "s3_dims": [
+            2,
+            8,
+            7
+          ],
+          "s3_rank": 85,
+          "s3_relpath": "schemes/known/avivorly/2x7x8_m85_Z.json"
+        },
+        {
+          "axis": "V",
+          "bud_size": 2,
+          "s3_dims": [
+            2,
+            8,
+            7
+          ],
+          "s3_rank": 85,
+          "s3_relpath": "schemes/known/avivorly/2x7x8_m85_Z.json"
+        },
+        {
+          "axis": "V",
+          "bud_size": 2,
+          "s3_dims": [
+            2,
+            8,
+            7
+          ],
+          "s3_rank": 85,
+          "s3_relpath": "schemes/known/avivorly/2x7x8_m85_Z.json"
+        },
+        {
+          "axis": "V",
+          "bud_size": 2,
+          "s3_dims": [
+            2,
+            8,
+            7
+          ],
+          "s3_rank": 85,
+          "s3_relpath": "schemes/known/avivorly/2x7x8_m85_Z.json"
+        },
+        {
+          "axis": "V",
+          "bud_size": 2,
+          "s3_dims": [
+            2,
+            8,
+            7
+          ],
+          "s3_rank": 85,
+          "s3_relpath": "schemes/known/avivorly/2x7x8_m85_Z.json"
+        },
+        {
+          "axis": "V",
+          "bud_size": 2,
+          "s3_dims": [
+            2,
+            8,
+            7
+          ],
+          "s3_rank": 85,
+          "s3_relpath": "schemes/known/avivorly/2x7x8_m85_Z.json"
+        }
+      ]
+    },
+    {
+      "shape": "4x26x30",
+      "format": [
+        4,
+        26,
+        30
+      ],
+      "rank": 1947,
+      "class": "Q",
+      "scheme_path": "schemes/4x26x30_m1947_Q.json.gz",
+      "mode": "any",
+      "s1_dims": [
+        2,
+        3,
+        13
+      ],
+      "s1_rank": 65,
+      "s1_relpath": "schemes/results/serendipitous_base/2x3x13_m65_6ae67a3e9af5c5f572336e4a487abfe206e7f9ed_ZT.json",
+      "s2_dims": [
+        2,
+        10,
+        2
+      ],
+      "s2_rank": 35,
+      "s2_relpath": "schemes/results/serendipitous_base/2x2x10_m35_345e170badac177dc04a57b8234798c8774be919_ZT.json",
+      "bud_groups": 15,
+      "s3_substitutions": [
+        {
+          "axis": "U",
+          "bud_size": 5,
+          "s3_dims": [
+            2,
+            10,
+            10
+          ],
+          "s3_rank": 148,
+          "s3_relpath": "schemes/known/avivorly/2x10x10_m148_Q.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 5,
+          "s3_dims": [
+            2,
+            10,
+            10
+          ],
+          "s3_rank": 148,
+          "s3_relpath": "schemes/known/avivorly/2x10x10_m148_Q.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 5,
+          "s3_dims": [
+            2,
+            10,
+            10
+          ],
+          "s3_rank": 148,
+          "s3_relpath": "schemes/known/avivorly/2x10x10_m148_Q.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 5,
+          "s3_dims": [
+            2,
+            10,
+            10
+          ],
+          "s3_rank": 148,
+          "s3_relpath": "schemes/known/avivorly/2x10x10_m148_Q.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 4,
+          "s3_dims": [
+            2,
+            10,
+            8
+          ],
+          "s3_rank": 120,
+          "s3_relpath": "schemes/known/avivorly/2x8x10_m120_Z.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 4,
+          "s3_dims": [
+            2,
+            10,
+            8
+          ],
+          "s3_rank": 120,
+          "s3_relpath": "schemes/known/avivorly/2x8x10_m120_Z.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 4,
+          "s3_dims": [
+            2,
+            10,
+            8
+          ],
+          "s3_rank": 120,
+          "s3_relpath": "schemes/known/avivorly/2x8x10_m120_Z.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 4,
+          "s3_dims": [
+            2,
+            10,
+            8
+          ],
+          "s3_rank": 120,
+          "s3_relpath": "schemes/known/avivorly/2x8x10_m120_Z.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 4,
+          "s3_dims": [
+            2,
+            10,
+            8
+          ],
+          "s3_rank": 120,
+          "s3_relpath": "schemes/known/avivorly/2x8x10_m120_Z.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 4,
+          "s3_dims": [
+            2,
+            10,
+            8
+          ],
+          "s3_rank": 120,
+          "s3_relpath": "schemes/known/avivorly/2x8x10_m120_Z.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 4,
+          "s3_dims": [
+            2,
+            10,
+            8
+          ],
+          "s3_rank": 120,
+          "s3_relpath": "schemes/known/avivorly/2x8x10_m120_Z.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 4,
+          "s3_dims": [
+            2,
+            10,
+            8
+          ],
+          "s3_rank": 120,
+          "s3_relpath": "schemes/known/avivorly/2x8x10_m120_Z.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 4,
+          "s3_dims": [
+            2,
+            10,
+            8
+          ],
+          "s3_rank": 120,
+          "s3_relpath": "schemes/known/avivorly/2x8x10_m120_Z.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 4,
+          "s3_dims": [
+            2,
+            10,
+            8
+          ],
+          "s3_rank": 120,
+          "s3_relpath": "schemes/known/avivorly/2x8x10_m120_Z.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 4,
+          "s3_dims": [
+            2,
+            10,
+            8
+          ],
+          "s3_rank": 120,
+          "s3_relpath": "schemes/known/avivorly/2x8x10_m120_Z.json"
+        }
+      ]
+    },
+    {
+      "shape": "4x21x22",
+      "format": [
+        4,
+        21,
+        22
+      ],
+      "rank": 1180,
+      "class": "Z",
+      "scheme_path": "schemes/4x21x22_m1180_Z.json.gz",
+      "mode": "Z",
+      "s1_dims": [
+        2,
+        3,
+        11
+      ],
+      "s1_rank": 55,
+      "s1_relpath": "schemes/results/serendipitous_base/2x3x11_m55_f7a29b60b3ee95731f3ec225b60801d785b2e0cf_ZT.json",
+      "s2_dims": [
+        2,
+        7,
+        2
+      ],
+      "s2_rank": 25,
+      "s2_relpath": "schemes/results/serendipitous_base/2x2x7_m25_ba1e7b672e2091b5e1ab9358893b60b34a271196_ZT.json",
+      "bud_groups": 16,
+      "s3_substitutions": [
+        {
+          "axis": "U",
+          "bud_size": 4,
+          "s3_dims": [
+            2,
+            7,
+            8
+          ],
+          "s3_rank": 85,
+          "s3_relpath": "schemes/known/avivorly/2x7x8_m85_Z.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 4,
+          "s3_dims": [
+            2,
+            7,
+            8
+          ],
+          "s3_rank": 85,
+          "s3_relpath": "schemes/known/avivorly/2x7x8_m85_Z.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 4,
+          "s3_dims": [
+            2,
+            7,
+            8
+          ],
+          "s3_rank": 85,
+          "s3_relpath": "schemes/known/avivorly/2x7x8_m85_Z.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 4,
+          "s3_dims": [
+            2,
+            7,
+            8
+          ],
+          "s3_rank": 85,
+          "s3_relpath": "schemes/known/avivorly/2x7x8_m85_Z.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 4,
+          "s3_dims": [
+            2,
+            7,
+            8
+          ],
+          "s3_rank": 85,
+          "s3_relpath": "schemes/known/avivorly/2x7x8_m85_Z.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 4,
+          "s3_dims": [
+            2,
+            7,
+            8
+          ],
+          "s3_rank": 85,
+          "s3_relpath": "schemes/known/avivorly/2x7x8_m85_Z.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 4,
+          "s3_dims": [
+            2,
+            7,
+            8
+          ],
+          "s3_rank": 85,
+          "s3_relpath": "schemes/known/avivorly/2x7x8_m85_Z.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 4,
+          "s3_dims": [
+            2,
+            7,
+            8
+          ],
+          "s3_rank": 85,
+          "s3_relpath": "schemes/known/avivorly/2x7x8_m85_Z.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 3,
+          "s3_dims": [
+            2,
+            7,
+            6
+          ],
+          "s3_rank": 65,
+          "s3_relpath": "schemes/results/ZT/2x6x7_m65_ZT.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 3,
+          "s3_dims": [
+            2,
+            7,
+            6
+          ],
+          "s3_rank": 65,
+          "s3_relpath": "schemes/results/ZT/2x6x7_m65_ZT.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 3,
+          "s3_dims": [
+            2,
+            7,
+            6
+          ],
+          "s3_rank": 65,
+          "s3_relpath": "schemes/results/ZT/2x6x7_m65_ZT.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 3,
+          "s3_dims": [
+            2,
+            7,
+            6
+          ],
+          "s3_rank": 65,
+          "s3_relpath": "schemes/results/ZT/2x6x7_m65_ZT.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 3,
+          "s3_dims": [
+            2,
+            7,
+            6
+          ],
+          "s3_rank": 65,
+          "s3_relpath": "schemes/results/ZT/2x6x7_m65_ZT.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 3,
+          "s3_dims": [
+            2,
+            7,
+            6
+          ],
+          "s3_rank": 65,
+          "s3_relpath": "schemes/results/ZT/2x6x7_m65_ZT.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 3,
+          "s3_dims": [
+            2,
+            7,
+            6
+          ],
+          "s3_rank": 65,
+          "s3_relpath": "schemes/results/ZT/2x6x7_m65_ZT.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            2,
+            7,
+            4
+          ],
+          "s3_rank": 45,
+          "s3_relpath": "schemes/results/ZT/2x4x7_m45_ZT.json"
+        }
+      ]
+    },
+    {
+      "shape": "4x18x28",
+      "format": [
+        4,
+        18,
+        28
+      ],
+      "rank": 1292,
+      "class": "Q",
+      "scheme_path": "schemes/4x18x28_m1292_Q.json.gz",
+      "mode": "any",
+      "s1_dims": [
+        2,
+        3,
+        14
+      ],
+      "s1_rank": 70,
+      "s1_relpath": "schemes/results/serendipitous_base/2x3x14_m70_39ac26f0360de99419d36abe6c9991c572e194d0_ZT.json",
+      "s2_dims": [
+        2,
+        6,
+        2
+      ],
+      "s2_rank": 21,
+      "s2_relpath": "schemes/known/alpha_tensor/2x2x6_m21_ZT.json",
+      "bud_groups": 16,
+      "s3_substitutions": [
+        {
+          "axis": "U",
+          "bud_size": 5,
+          "s3_dims": [
+            2,
+            6,
+            10
+          ],
+          "s3_rank": 92,
+          "s3_relpath": "schemes/known/avivorly/2x6x10_m92_Q.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 5,
+          "s3_dims": [
+            2,
+            6,
+            10
+          ],
+          "s3_rank": 92,
+          "s3_relpath": "schemes/known/avivorly/2x6x10_m92_Q.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 5,
+          "s3_dims": [
+            2,
+            6,
+            10
+          ],
+          "s3_rank": 92,
+          "s3_relpath": "schemes/known/avivorly/2x6x10_m92_Q.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 5,
+          "s3_dims": [
+            2,
+            6,
+            10
+          ],
+          "s3_rank": 92,
+          "s3_relpath": "schemes/known/avivorly/2x6x10_m92_Q.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 5,
+          "s3_dims": [
+            2,
+            6,
+            10
+          ],
+          "s3_rank": 92,
+          "s3_relpath": "schemes/known/avivorly/2x6x10_m92_Q.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 5,
+          "s3_dims": [
+            2,
+            6,
+            10
+          ],
+          "s3_rank": 92,
+          "s3_relpath": "schemes/known/avivorly/2x6x10_m92_Q.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 5,
+          "s3_dims": [
+            2,
+            6,
+            10
+          ],
+          "s3_rank": 92,
+          "s3_relpath": "schemes/known/avivorly/2x6x10_m92_Q.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 4,
+          "s3_dims": [
+            2,
+            6,
+            8
+          ],
+          "s3_rank": 74,
+          "s3_relpath": "schemes/known/avivorly/2x6x8_m74_Z.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 4,
+          "s3_dims": [
+            2,
+            6,
+            8
+          ],
+          "s3_rank": 74,
+          "s3_relpath": "schemes/known/avivorly/2x6x8_m74_Z.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 4,
+          "s3_dims": [
+            2,
+            6,
+            8
+          ],
+          "s3_rank": 74,
+          "s3_relpath": "schemes/known/avivorly/2x6x8_m74_Z.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 4,
+          "s3_dims": [
+            2,
+            6,
+            8
+          ],
+          "s3_rank": 74,
+          "s3_relpath": "schemes/known/avivorly/2x6x8_m74_Z.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 4,
+          "s3_dims": [
+            2,
+            6,
+            8
+          ],
+          "s3_rank": 74,
+          "s3_relpath": "schemes/known/avivorly/2x6x8_m74_Z.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 4,
+          "s3_dims": [
+            2,
+            6,
+            8
+          ],
+          "s3_rank": 74,
+          "s3_relpath": "schemes/known/avivorly/2x6x8_m74_Z.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 4,
+          "s3_dims": [
+            2,
+            6,
+            8
+          ],
+          "s3_rank": 74,
+          "s3_relpath": "schemes/known/avivorly/2x6x8_m74_Z.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 4,
+          "s3_dims": [
+            2,
+            6,
+            8
+          ],
+          "s3_rank": 74,
+          "s3_relpath": "schemes/known/avivorly/2x6x8_m74_Z.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 3,
+          "s3_dims": [
+            2,
+            6,
+            6
+          ],
+          "s3_rank": 56,
+          "s3_relpath": "schemes/results/ZT/2x6x6_m56_ZT.json"
+        }
+      ]
+    },
+    {
+      "shape": "4x22x24",
+      "format": [
+        4,
+        22,
+        24
+      ],
+      "rank": 1337,
+      "class": "Q",
+      "scheme_path": "schemes/4x22x24_m1337_Q.json.gz",
+      "mode": "any",
+      "s1_dims": [
+        2,
+        3,
+        11
+      ],
+      "s1_rank": 55,
+      "s1_relpath": "schemes/results/serendipitous_base/2x3x11_m55_f7a29b60b3ee95731f3ec225b60801d785b2e0cf_ZT.json",
+      "s2_dims": [
+        2,
+        8,
+        2
+      ],
+      "s2_rank": 28,
+      "s2_relpath": "schemes/results/serendipitous_base/2x2x8_m28_506855793a06125ebc945b0f848679adb7a9fb76_ZT.json",
+      "bud_groups": 16,
+      "s3_substitutions": [
+        {
+          "axis": "U",
+          "bud_size": 4,
+          "s3_dims": [
+            2,
+            8,
+            8
+          ],
+          "s3_rank": 96,
+          "s3_relpath": "schemes/known/avivorly/2x8x8_m96_Q.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 4,
+          "s3_dims": [
+            2,
+            8,
+            8
+          ],
+          "s3_rank": 96,
+          "s3_relpath": "schemes/known/avivorly/2x8x8_m96_Q.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 4,
+          "s3_dims": [
+            2,
+            8,
+            8
+          ],
+          "s3_rank": 96,
+          "s3_relpath": "schemes/known/avivorly/2x8x8_m96_Q.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 4,
+          "s3_dims": [
+            2,
+            8,
+            8
+          ],
+          "s3_rank": 96,
+          "s3_relpath": "schemes/known/avivorly/2x8x8_m96_Q.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 4,
+          "s3_dims": [
+            2,
+            8,
+            8
+          ],
+          "s3_rank": 96,
+          "s3_relpath": "schemes/known/avivorly/2x8x8_m96_Q.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 4,
+          "s3_dims": [
+            2,
+            8,
+            8
+          ],
+          "s3_rank": 96,
+          "s3_relpath": "schemes/known/avivorly/2x8x8_m96_Q.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 4,
+          "s3_dims": [
+            2,
+            8,
+            8
+          ],
+          "s3_rank": 96,
+          "s3_relpath": "schemes/known/avivorly/2x8x8_m96_Q.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 4,
+          "s3_dims": [
+            2,
+            8,
+            8
+          ],
+          "s3_rank": 96,
+          "s3_relpath": "schemes/known/avivorly/2x8x8_m96_Q.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 3,
+          "s3_dims": [
+            2,
+            8,
+            6
+          ],
+          "s3_rank": 74,
+          "s3_relpath": "schemes/known/avivorly/2x6x8_m74_Z.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 3,
+          "s3_dims": [
+            2,
+            8,
+            6
+          ],
+          "s3_rank": 74,
+          "s3_relpath": "schemes/known/avivorly/2x6x8_m74_Z.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 3,
+          "s3_dims": [
+            2,
+            8,
+            6
+          ],
+          "s3_rank": 74,
+          "s3_relpath": "schemes/known/avivorly/2x6x8_m74_Z.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 3,
+          "s3_dims": [
+            2,
+            8,
+            6
+          ],
+          "s3_rank": 74,
+          "s3_relpath": "schemes/known/avivorly/2x6x8_m74_Z.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 3,
+          "s3_dims": [
+            2,
+            8,
+            6
+          ],
+          "s3_rank": 74,
+          "s3_relpath": "schemes/known/avivorly/2x6x8_m74_Z.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 3,
+          "s3_dims": [
+            2,
+            8,
+            6
+          ],
+          "s3_rank": 74,
+          "s3_relpath": "schemes/known/avivorly/2x6x8_m74_Z.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 3,
+          "s3_dims": [
+            2,
+            8,
+            6
+          ],
+          "s3_rank": 74,
+          "s3_relpath": "schemes/known/avivorly/2x6x8_m74_Z.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            2,
+            8,
+            4
+          ],
+          "s3_rank": 51,
+          "s3_relpath": "schemes/results/ZT/2x4x8_m51_ZT.json"
+        }
+      ]
+    },
+    {
+      "shape": "4x26x28",
+      "format": [
+        4,
+        26,
+        28
+      ],
+      "rank": 1820,
+      "class": "Z",
+      "scheme_path": "schemes/4x26x28_m1820_Z.json.gz",
+      "mode": "Z",
+      "s1_dims": [
+        2,
+        4,
+        13
+      ],
+      "s1_rank": 84,
+      "s1_relpath": "schemes/results/serendipitous_base/2x4x13_m84_e0fd00fee2bf6dbf51c5f85cffde8ef15b7d026f_Z.json",
+      "s2_dims": [
+        2,
+        7,
+        2
+      ],
+      "s2_rank": 25,
+      "s2_relpath": "schemes/results/serendipitous_base/2x2x7_m25_ba1e7b672e2091b5e1ab9358893b60b34a271196_ZT.json",
+      "bud_groups": 24,
+      "s3_substitutions": [
+        {
+          "axis": "U",
+          "bud_size": 4,
+          "s3_dims": [
+            2,
+            7,
+            8
+          ],
+          "s3_rank": 85,
+          "s3_relpath": "schemes/known/avivorly/2x7x8_m85_Z.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 4,
+          "s3_dims": [
+            2,
+            7,
+            8
+          ],
+          "s3_rank": 85,
+          "s3_relpath": "schemes/known/avivorly/2x7x8_m85_Z.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 4,
+          "s3_dims": [
+            2,
+            7,
+            8
+          ],
+          "s3_rank": 85,
+          "s3_relpath": "schemes/known/avivorly/2x7x8_m85_Z.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 4,
+          "s3_dims": [
+            2,
+            7,
+            8
+          ],
+          "s3_rank": 85,
+          "s3_relpath": "schemes/known/avivorly/2x7x8_m85_Z.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 4,
+          "s3_dims": [
+            2,
+            7,
+            8
+          ],
+          "s3_rank": 85,
+          "s3_relpath": "schemes/known/avivorly/2x7x8_m85_Z.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 4,
+          "s3_dims": [
+            2,
+            7,
+            8
+          ],
+          "s3_rank": 85,
+          "s3_relpath": "schemes/known/avivorly/2x7x8_m85_Z.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 4,
+          "s3_dims": [
+            2,
+            7,
+            8
+          ],
+          "s3_rank": 85,
+          "s3_relpath": "schemes/known/avivorly/2x7x8_m85_Z.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 4,
+          "s3_dims": [
+            2,
+            7,
+            8
+          ],
+          "s3_rank": 85,
+          "s3_relpath": "schemes/known/avivorly/2x7x8_m85_Z.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 3,
+          "s3_dims": [
+            2,
+            7,
+            6
+          ],
+          "s3_rank": 65,
+          "s3_relpath": "schemes/results/ZT/2x6x7_m65_ZT.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 3,
+          "s3_dims": [
+            2,
+            7,
+            6
+          ],
+          "s3_rank": 65,
+          "s3_relpath": "schemes/results/ZT/2x6x7_m65_ZT.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 3,
+          "s3_dims": [
+            2,
+            7,
+            6
+          ],
+          "s3_rank": 65,
+          "s3_relpath": "schemes/results/ZT/2x6x7_m65_ZT.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 3,
+          "s3_dims": [
+            2,
+            7,
+            6
+          ],
+          "s3_rank": 65,
+          "s3_relpath": "schemes/results/ZT/2x6x7_m65_ZT.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 3,
+          "s3_dims": [
+            2,
+            7,
+            6
+          ],
+          "s3_rank": 65,
+          "s3_relpath": "schemes/results/ZT/2x6x7_m65_ZT.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 3,
+          "s3_dims": [
+            2,
+            7,
+            6
+          ],
+          "s3_rank": 65,
+          "s3_relpath": "schemes/results/ZT/2x6x7_m65_ZT.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 3,
+          "s3_dims": [
+            2,
+            7,
+            6
+          ],
+          "s3_rank": 65,
+          "s3_relpath": "schemes/results/ZT/2x6x7_m65_ZT.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 3,
+          "s3_dims": [
+            2,
+            7,
+            6
+          ],
+          "s3_rank": 65,
+          "s3_relpath": "schemes/results/ZT/2x6x7_m65_ZT.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 3,
+          "s3_dims": [
+            2,
+            7,
+            6
+          ],
+          "s3_rank": 65,
+          "s3_relpath": "schemes/results/ZT/2x6x7_m65_ZT.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 3,
+          "s3_dims": [
+            2,
+            7,
+            6
+          ],
+          "s3_rank": 65,
+          "s3_relpath": "schemes/results/ZT/2x6x7_m65_ZT.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 3,
+          "s3_dims": [
+            2,
+            7,
+            6
+          ],
+          "s3_rank": 65,
+          "s3_relpath": "schemes/results/ZT/2x6x7_m65_ZT.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 3,
+          "s3_dims": [
+            2,
+            7,
+            6
+          ],
+          "s3_rank": 65,
+          "s3_relpath": "schemes/results/ZT/2x6x7_m65_ZT.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 3,
+          "s3_dims": [
+            2,
+            7,
+            6
+          ],
+          "s3_rank": 65,
+          "s3_relpath": "schemes/results/ZT/2x6x7_m65_ZT.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 3,
+          "s3_dims": [
+            2,
+            7,
+            6
+          ],
+          "s3_rank": 65,
+          "s3_relpath": "schemes/results/ZT/2x6x7_m65_ZT.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 3,
+          "s3_dims": [
+            2,
+            7,
+            6
+          ],
+          "s3_rank": 65,
+          "s3_relpath": "schemes/results/ZT/2x6x7_m65_ZT.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 3,
+          "s3_dims": [
+            2,
+            7,
+            6
+          ],
+          "s3_rank": 65,
+          "s3_relpath": "schemes/results/ZT/2x6x7_m65_ZT.json"
+        }
+      ]
+    },
+    {
+      "shape": "7x16x18",
+      "format": [
+        7,
+        16,
+        18
+      ],
+      "rank": 1286,
+      "class": "Z",
+      "scheme_path": "schemes/7x16x18_m1286_Z.json.gz",
+      "mode": "Z",
+      "s1_dims": [
+        2,
+        3,
+        7
+      ],
+      "s1_rank": 35,
+      "s1_relpath": "schemes/results/serendipitous_base/2x3x7_m35_c2aaabd19689841caf8b366aac103d35488a2625_ZT.json",
+      "s2_dims": [
+        8,
+        6,
+        1
+      ],
+      "s2_rank": 48,
+      "s2_relpath": "naive",
+      "bud_groups": 16,
+      "s3_substitutions": [
+        {
+          "axis": "U",
+          "bud_size": 3,
+          "s3_dims": [
+            8,
+            6,
+            3
+          ],
+          "s3_rank": 108,
+          "s3_relpath": "schemes/results/ZT/3x6x8_m108_ZT.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 3,
+          "s3_dims": [
+            8,
+            6,
+            3
+          ],
+          "s3_rank": 108,
+          "s3_relpath": "schemes/results/ZT/3x6x8_m108_ZT.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 3,
+          "s3_dims": [
+            8,
+            6,
+            3
+          ],
+          "s3_rank": 108,
+          "s3_relpath": "schemes/results/ZT/3x6x8_m108_ZT.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            8,
+            6,
+            2
+          ],
+          "s3_rank": 74,
+          "s3_relpath": "schemes/known/avivorly/2x6x8_m74_Z.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            8,
+            6,
+            2
+          ],
+          "s3_rank": 74,
+          "s3_relpath": "schemes/known/avivorly/2x6x8_m74_Z.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            8,
+            6,
+            2
+          ],
+          "s3_rank": 74,
+          "s3_relpath": "schemes/known/avivorly/2x6x8_m74_Z.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            8,
+            6,
+            2
+          ],
+          "s3_rank": 74,
+          "s3_relpath": "schemes/known/avivorly/2x6x8_m74_Z.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            8,
+            6,
+            2
+          ],
+          "s3_rank": 74,
+          "s3_relpath": "schemes/known/avivorly/2x6x8_m74_Z.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            8,
+            6,
+            2
+          ],
+          "s3_rank": 74,
+          "s3_relpath": "schemes/known/avivorly/2x6x8_m74_Z.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            8,
+            6,
+            2
+          ],
+          "s3_rank": 74,
+          "s3_relpath": "schemes/known/avivorly/2x6x8_m74_Z.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            8,
+            6,
+            2
+          ],
+          "s3_rank": 74,
+          "s3_relpath": "schemes/known/avivorly/2x6x8_m74_Z.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            8,
+            6,
+            2
+          ],
+          "s3_rank": 74,
+          "s3_relpath": "schemes/known/avivorly/2x6x8_m74_Z.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            8,
+            6,
+            2
+          ],
+          "s3_rank": 74,
+          "s3_relpath": "schemes/known/avivorly/2x6x8_m74_Z.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            8,
+            6,
+            2
+          ],
+          "s3_rank": 74,
+          "s3_relpath": "schemes/known/avivorly/2x6x8_m74_Z.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            8,
+            6,
+            2
+          ],
+          "s3_rank": 74,
+          "s3_relpath": "schemes/known/avivorly/2x6x8_m74_Z.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            8,
+            6,
+            2
+          ],
+          "s3_rank": 74,
+          "s3_relpath": "schemes/known/avivorly/2x6x8_m74_Z.json"
+        }
+      ]
+    },
+    {
+      "shape": "4x12x28",
+      "format": [
+        4,
+        12,
+        28
+      ],
+      "rank": 890,
+      "class": "Z",
+      "scheme_path": "schemes/4x12x28_m890_Z.json.gz",
+      "mode": "Z",
+      "s1_dims": [
+        2,
+        3,
+        4
+      ],
+      "s1_rank": 20,
+      "s1_relpath": "schemes/results/serendipitous_base/2x3x4_m20_1a73d5628897e0e0f32ac28134a0a5f5ba0608cb_Z.json",
+      "s2_dims": [
+        2,
+        4,
+        7
+      ],
+      "s2_rank": 45,
+      "s2_relpath": "schemes/results/ZT/2x4x7_m45_ZT.json",
+      "bud_groups": 2,
+      "s3_substitutions": [
+        {
+          "axis": "W",
+          "bud_size": 2,
+          "s3_dims": [
+            2,
+            8,
+            7
+          ],
+          "s3_rank": 85,
+          "s3_relpath": "schemes/known/avivorly/2x7x8_m85_Z.json"
+        },
+        {
+          "axis": "W",
+          "bud_size": 2,
+          "s3_dims": [
+            2,
+            8,
+            7
+          ],
+          "s3_rank": 85,
+          "s3_relpath": "schemes/known/avivorly/2x7x8_m85_Z.json"
+        }
+      ]
+    },
+    {
+      "shape": "4x15x28",
+      "format": [
+        4,
+        15,
+        28
+      ],
+      "rank": 1094,
+      "class": "Z",
+      "scheme_path": "schemes/4x15x28_m1094_Z.json.gz",
+      "mode": "Z",
+      "s1_dims": [
+        2,
+        3,
+        4
+      ],
+      "s1_rank": 20,
+      "s1_relpath": "schemes/results/serendipitous_base/2x3x4_m20_1a73d5628897e0e0f32ac28134a0a5f5ba0608cb_Z.json",
+      "s2_dims": [
+        2,
+        5,
+        7
+      ],
+      "s2_rank": 55,
+      "s2_relpath": "schemes/results/ZT/2x5x7_m55_ZT.json",
+      "bud_groups": 2,
+      "s3_substitutions": [
+        {
+          "axis": "W",
+          "bud_size": 2,
+          "s3_dims": [
+            2,
+            10,
+            7
+          ],
+          "s3_rank": 107,
+          "s3_relpath": "schemes/known/avivorly/2x7x10_m107_Z.json"
+        },
+        {
+          "axis": "W",
+          "bud_size": 2,
+          "s3_dims": [
+            2,
+            10,
+            7
+          ],
+          "s3_rank": 107,
+          "s3_relpath": "schemes/known/avivorly/2x7x10_m107_Z.json"
+        }
+      ]
+    },
+    {
+      "shape": "4x21x28",
+      "format": [
+        4,
+        21,
+        28
+      ],
+      "rank": 1495,
+      "class": "Z",
+      "scheme_path": "schemes/4x21x28_m1495_Z.json.gz",
+      "mode": "ZT",
+      "s1_dims": [
+        2,
+        4,
+        7
+      ],
+      "s1_rank": 46,
+      "s1_relpath": "schemes/results/serendipitous_base/2x4x7_m46_e09c7dfeefbf3e287bf654d7e50748a9bc31fb2b_ZT.json",
+      "s2_dims": [
+        2,
+        7,
+        3
+      ],
+      "s2_rank": 35,
+      "s2_relpath": "schemes/results/ZT/2x3x7_m35_ZT.json",
+      "bud_groups": 23,
+      "s3_substitutions": [
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            2,
+            7,
+            6
+          ],
+          "s3_rank": 65,
+          "s3_relpath": "schemes/results/ZT/2x6x7_m65_ZT.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            2,
+            7,
+            6
+          ],
+          "s3_rank": 65,
+          "s3_relpath": "schemes/results/ZT/2x6x7_m65_ZT.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            2,
+            7,
+            6
+          ],
+          "s3_rank": 65,
+          "s3_relpath": "schemes/results/ZT/2x6x7_m65_ZT.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            2,
+            7,
+            6
+          ],
+          "s3_rank": 65,
+          "s3_relpath": "schemes/results/ZT/2x6x7_m65_ZT.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            2,
+            7,
+            6
+          ],
+          "s3_rank": 65,
+          "s3_relpath": "schemes/results/ZT/2x6x7_m65_ZT.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            2,
+            7,
+            6
+          ],
+          "s3_rank": 65,
+          "s3_relpath": "schemes/results/ZT/2x6x7_m65_ZT.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            2,
+            7,
+            6
+          ],
+          "s3_rank": 65,
+          "s3_relpath": "schemes/results/ZT/2x6x7_m65_ZT.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            2,
+            7,
+            6
+          ],
+          "s3_rank": 65,
+          "s3_relpath": "schemes/results/ZT/2x6x7_m65_ZT.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            2,
+            7,
+            6
+          ],
+          "s3_rank": 65,
+          "s3_relpath": "schemes/results/ZT/2x6x7_m65_ZT.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            2,
+            7,
+            6
+          ],
+          "s3_rank": 65,
+          "s3_relpath": "schemes/results/ZT/2x6x7_m65_ZT.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            2,
+            7,
+            6
+          ],
+          "s3_rank": 65,
+          "s3_relpath": "schemes/results/ZT/2x6x7_m65_ZT.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            2,
+            7,
+            6
+          ],
+          "s3_rank": 65,
+          "s3_relpath": "schemes/results/ZT/2x6x7_m65_ZT.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            2,
+            7,
+            6
+          ],
+          "s3_rank": 65,
+          "s3_relpath": "schemes/results/ZT/2x6x7_m65_ZT.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            2,
+            7,
+            6
+          ],
+          "s3_rank": 65,
+          "s3_relpath": "schemes/results/ZT/2x6x7_m65_ZT.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            2,
+            7,
+            6
+          ],
+          "s3_rank": 65,
+          "s3_relpath": "schemes/results/ZT/2x6x7_m65_ZT.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            2,
+            7,
+            6
+          ],
+          "s3_rank": 65,
+          "s3_relpath": "schemes/results/ZT/2x6x7_m65_ZT.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            2,
+            7,
+            6
+          ],
+          "s3_rank": 65,
+          "s3_relpath": "schemes/results/ZT/2x6x7_m65_ZT.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            2,
+            7,
+            6
+          ],
+          "s3_rank": 65,
+          "s3_relpath": "schemes/results/ZT/2x6x7_m65_ZT.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            2,
+            7,
+            6
+          ],
+          "s3_rank": 65,
+          "s3_relpath": "schemes/results/ZT/2x6x7_m65_ZT.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            2,
+            7,
+            6
+          ],
+          "s3_rank": 65,
+          "s3_relpath": "schemes/results/ZT/2x6x7_m65_ZT.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            2,
+            7,
+            6
+          ],
+          "s3_rank": 65,
+          "s3_relpath": "schemes/results/ZT/2x6x7_m65_ZT.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            2,
+            7,
+            6
+          ],
+          "s3_rank": 65,
+          "s3_relpath": "schemes/results/ZT/2x6x7_m65_ZT.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            2,
+            7,
+            6
+          ],
+          "s3_rank": 65,
+          "s3_relpath": "schemes/results/ZT/2x6x7_m65_ZT.json"
+        }
+      ]
+    },
+    {
+      "shape": "4x15x24",
+      "format": [
+        4,
+        15,
+        24
+      ],
+      "rank": 936,
+      "class": "Q",
+      "scheme_path": "schemes/4x15x24_m936_Q.json.gz",
+      "mode": "any",
+      "s1_dims": [
+        2,
+        3,
+        4
+      ],
+      "s1_rank": 20,
+      "s1_relpath": "schemes/results/serendipitous_base/2x3x4_m20_1a73d5628897e0e0f32ac28134a0a5f5ba0608cb_Z.json",
+      "s2_dims": [
+        2,
+        5,
+        6
+      ],
+      "s2_rank": 47,
+      "s2_relpath": "schemes/results/serendipitous_base/2x5x6_m47_5ec0a82ac73bd3bfcc87c60784674ec9d83c136c_Z.json",
+      "bud_groups": 2,
+      "s3_substitutions": [
+        {
+          "axis": "W",
+          "bud_size": 2,
+          "s3_dims": [
+            2,
+            10,
+            6
+          ],
+          "s3_rank": 92,
+          "s3_relpath": "schemes/known/avivorly/2x6x10_m92_Q.json"
+        },
+        {
+          "axis": "W",
+          "bud_size": 2,
+          "s3_dims": [
+            2,
+            10,
+            6
+          ],
+          "s3_rank": 92,
+          "s3_relpath": "schemes/known/avivorly/2x6x10_m92_Q.json"
+        }
+      ]
+    },
+    {
+      "shape": "4x13x27",
+      "format": [
+        4,
+        13,
+        27
+      ],
+      "rank": 940,
+      "class": "Z",
+      "scheme_path": "schemes/4x13x27_m940_Z.json.gz",
+      "mode": "ZT",
+      "s1_dims": [
+        2,
+        3,
+        13
+      ],
+      "s1_rank": 65,
+      "s1_relpath": "schemes/results/serendipitous_base/2x3x13_m65_6ae67a3e9af5c5f572336e4a487abfe206e7f9ed_ZT.json",
+      "s2_dims": [
+        2,
+        9,
+        1
+      ],
+      "s2_rank": 18,
+      "s2_relpath": "naive",
+      "bud_groups": 15,
+      "s3_substitutions": [
+        {
+          "axis": "U",
+          "bud_size": 5,
+          "s3_dims": [
+            2,
+            9,
+            5
+          ],
+          "s3_rank": 71,
+          "s3_relpath": "schemes/results/ZT/2x5x9_m71_ZT.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 5,
+          "s3_dims": [
+            2,
+            9,
+            5
+          ],
+          "s3_rank": 71,
+          "s3_relpath": "schemes/results/ZT/2x5x9_m71_ZT.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 5,
+          "s3_dims": [
+            2,
+            9,
+            5
+          ],
+          "s3_rank": 71,
+          "s3_relpath": "schemes/results/ZT/2x5x9_m71_ZT.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 5,
+          "s3_dims": [
+            2,
+            9,
+            5
+          ],
+          "s3_rank": 71,
+          "s3_relpath": "schemes/results/ZT/2x5x9_m71_ZT.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 4,
+          "s3_dims": [
+            2,
+            9,
+            4
+          ],
+          "s3_rank": 58,
+          "s3_relpath": "schemes/results/ZT/2x4x9_m58_ZT.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 4,
+          "s3_dims": [
+            2,
+            9,
+            4
+          ],
+          "s3_rank": 58,
+          "s3_relpath": "schemes/results/ZT/2x4x9_m58_ZT.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 4,
+          "s3_dims": [
+            2,
+            9,
+            4
+          ],
+          "s3_rank": 58,
+          "s3_relpath": "schemes/results/ZT/2x4x9_m58_ZT.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 4,
+          "s3_dims": [
+            2,
+            9,
+            4
+          ],
+          "s3_rank": 58,
+          "s3_relpath": "schemes/results/ZT/2x4x9_m58_ZT.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 4,
+          "s3_dims": [
+            2,
+            9,
+            4
+          ],
+          "s3_rank": 58,
+          "s3_relpath": "schemes/results/ZT/2x4x9_m58_ZT.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 4,
+          "s3_dims": [
+            2,
+            9,
+            4
+          ],
+          "s3_rank": 58,
+          "s3_relpath": "schemes/results/ZT/2x4x9_m58_ZT.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 4,
+          "s3_dims": [
+            2,
+            9,
+            4
+          ],
+          "s3_rank": 58,
+          "s3_relpath": "schemes/results/ZT/2x4x9_m58_ZT.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 4,
+          "s3_dims": [
+            2,
+            9,
+            4
+          ],
+          "s3_rank": 58,
+          "s3_relpath": "schemes/results/ZT/2x4x9_m58_ZT.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 4,
+          "s3_dims": [
+            2,
+            9,
+            4
+          ],
+          "s3_rank": 58,
+          "s3_relpath": "schemes/results/ZT/2x4x9_m58_ZT.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 4,
+          "s3_dims": [
+            2,
+            9,
+            4
+          ],
+          "s3_rank": 58,
+          "s3_relpath": "schemes/results/ZT/2x4x9_m58_ZT.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 4,
+          "s3_dims": [
+            2,
+            9,
+            4
+          ],
+          "s3_rank": 58,
+          "s3_relpath": "schemes/results/ZT/2x4x9_m58_ZT.json"
+        }
+      ]
+    },
+    {
+      "shape": "4x21x24",
+      "format": [
+        4,
+        21,
+        24
+      ],
+      "rank": 1273,
+      "class": "Z",
+      "scheme_path": "schemes/4x21x24_m1273_Z.json.gz",
+      "mode": "Z",
+      "s1_dims": [
+        2,
+        7,
+        8
+      ],
+      "s1_rank": 85,
+      "s1_relpath": "schemes/known/avivorly/2x7x8_m85_Z.json",
+      "s2_dims": [
+        2,
+        3,
+        3
+      ],
+      "s2_rank": 15,
+      "s2_relpath": "schemes/known/alpha_tensor/2x3x3_m15_ZT.json",
+      "bud_groups": 2,
+      "s3_substitutions": [
+        {
+          "axis": "V",
+          "bud_size": 2,
+          "s3_dims": [
+            4,
+            3,
+            3
+          ],
+          "s3_rank": 29,
+          "s3_relpath": "schemes/known/alpha_tensor/3x3x4_m29_Z.json"
+        },
+        {
+          "axis": "V",
+          "bud_size": 2,
+          "s3_dims": [
+            4,
+            3,
+            3
+          ],
+          "s3_rank": 29,
+          "s3_relpath": "schemes/known/alpha_tensor/3x3x4_m29_Z.json"
+        }
+      ]
+    },
+    {
+      "shape": "4x18x32",
+      "format": [
+        4,
+        18,
+        32
+      ],
+      "rank": 1472,
+      "class": "Z",
+      "scheme_path": "schemes/4x18x32_m1472_Z.json.gz",
+      "mode": "Z",
+      "s1_dims": [
+        2,
+        3,
+        4
+      ],
+      "s1_rank": 20,
+      "s1_relpath": "schemes/results/serendipitous_base/2x3x4_m20_1a73d5628897e0e0f32ac28134a0a5f5ba0608cb_Z.json",
+      "s2_dims": [
+        2,
+        6,
+        8
+      ],
+      "s2_rank": 74,
+      "s2_relpath": "schemes/known/avivorly/2x6x8_m74_Z.json",
+      "bud_groups": 2,
+      "s3_substitutions": [
+        {
+          "axis": "W",
+          "bud_size": 2,
+          "s3_dims": [
+            2,
+            12,
+            8
+          ],
+          "s3_rank": 144,
+          "s3_relpath": "schemes/known/avivorly/2x8x12_m144_Z.json"
+        },
+        {
+          "axis": "W",
+          "bud_size": 2,
+          "s3_dims": [
+            2,
+            12,
+            8
+          ],
+          "s3_rank": 144,
+          "s3_relpath": "schemes/known/avivorly/2x8x12_m144_Z.json"
+        }
+      ]
+    },
+    {
+      "shape": "4x21x30",
+      "format": [
+        4,
+        21,
+        30
+      ],
+      "rank": 1598,
+      "class": "Q",
+      "scheme_path": "schemes/4x21x30_m1598_Q.json.gz",
+      "mode": "any",
+      "s1_dims": [
+        2,
+        3,
+        7
+      ],
+      "s1_rank": 35,
+      "s1_relpath": "schemes/results/serendipitous_base/2x3x7_m35_c2aaabd19689841caf8b366aac103d35488a2625_ZT.json",
+      "s2_dims": [
+        2,
+        10,
+        3
+      ],
+      "s2_rank": 50,
+      "s2_relpath": "schemes/results/ZT/2x3x10_m50_ZT.json",
+      "bud_groups": 16,
+      "s3_substitutions": [
+        {
+          "axis": "U",
+          "bud_size": 3,
+          "s3_dims": [
+            2,
+            10,
+            9
+          ],
+          "s3_rank": 134,
+          "s3_relpath": "schemes/known/avivorly/2x9x10_m134_Q.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 3,
+          "s3_dims": [
+            2,
+            10,
+            9
+          ],
+          "s3_rank": 134,
+          "s3_relpath": "schemes/known/avivorly/2x9x10_m134_Q.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 3,
+          "s3_dims": [
+            2,
+            10,
+            9
+          ],
+          "s3_rank": 134,
+          "s3_relpath": "schemes/known/avivorly/2x9x10_m134_Q.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            2,
+            10,
+            6
+          ],
+          "s3_rank": 92,
+          "s3_relpath": "schemes/known/avivorly/2x6x10_m92_Q.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            2,
+            10,
+            6
+          ],
+          "s3_rank": 92,
+          "s3_relpath": "schemes/known/avivorly/2x6x10_m92_Q.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            2,
+            10,
+            6
+          ],
+          "s3_rank": 92,
+          "s3_relpath": "schemes/known/avivorly/2x6x10_m92_Q.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            2,
+            10,
+            6
+          ],
+          "s3_rank": 92,
+          "s3_relpath": "schemes/known/avivorly/2x6x10_m92_Q.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            2,
+            10,
+            6
+          ],
+          "s3_rank": 92,
+          "s3_relpath": "schemes/known/avivorly/2x6x10_m92_Q.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            2,
+            10,
+            6
+          ],
+          "s3_rank": 92,
+          "s3_relpath": "schemes/known/avivorly/2x6x10_m92_Q.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            2,
+            10,
+            6
+          ],
+          "s3_rank": 92,
+          "s3_relpath": "schemes/known/avivorly/2x6x10_m92_Q.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            2,
+            10,
+            6
+          ],
+          "s3_rank": 92,
+          "s3_relpath": "schemes/known/avivorly/2x6x10_m92_Q.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            2,
+            10,
+            6
+          ],
+          "s3_rank": 92,
+          "s3_relpath": "schemes/known/avivorly/2x6x10_m92_Q.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            2,
+            10,
+            6
+          ],
+          "s3_rank": 92,
+          "s3_relpath": "schemes/known/avivorly/2x6x10_m92_Q.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            2,
+            10,
+            6
+          ],
+          "s3_rank": 92,
+          "s3_relpath": "schemes/known/avivorly/2x6x10_m92_Q.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            2,
+            10,
+            6
+          ],
+          "s3_rank": 92,
+          "s3_relpath": "schemes/known/avivorly/2x6x10_m92_Q.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            2,
+            10,
+            6
+          ],
+          "s3_rank": 92,
+          "s3_relpath": "schemes/known/avivorly/2x6x10_m92_Q.json"
+        }
+      ]
+    },
+    {
+      "shape": "4x27x28",
+      "format": [
+        4,
+        27,
+        28
+      ],
+      "rank": 1884,
+      "class": "Q",
+      "scheme_path": "schemes/4x27x28_m1884_Q.json.gz",
+      "mode": "any",
+      "s1_dims": [
+        2,
+        3,
+        7
+      ],
+      "s1_rank": 35,
+      "s1_relpath": "schemes/results/serendipitous_base/2x3x7_m35_c2aaabd19689841caf8b366aac103d35488a2625_ZT.json",
+      "s2_dims": [
+        2,
+        9,
+        4
+      ],
+      "s2_rank": 58,
+      "s2_relpath": "schemes/results/ZT/2x4x9_m58_ZT.json",
+      "bud_groups": 16,
+      "s3_substitutions": [
+        {
+          "axis": "U",
+          "bud_size": 3,
+          "s3_dims": [
+            2,
+            9,
+            12
+          ],
+          "s3_rank": 160,
+          "s3_relpath": "schemes/known/avivorly/2x9x12_m160_Z.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 3,
+          "s3_dims": [
+            2,
+            9,
+            12
+          ],
+          "s3_rank": 160,
+          "s3_relpath": "schemes/known/avivorly/2x9x12_m160_Z.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 3,
+          "s3_dims": [
+            2,
+            9,
+            12
+          ],
+          "s3_rank": 160,
+          "s3_relpath": "schemes/known/avivorly/2x9x12_m160_Z.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            2,
+            9,
+            8
+          ],
+          "s3_rank": 108,
+          "s3_relpath": "schemes/known/avivorly/2x8x9_m108_Q.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            2,
+            9,
+            8
+          ],
+          "s3_rank": 108,
+          "s3_relpath": "schemes/known/avivorly/2x8x9_m108_Q.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            2,
+            9,
+            8
+          ],
+          "s3_rank": 108,
+          "s3_relpath": "schemes/known/avivorly/2x8x9_m108_Q.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            2,
+            9,
+            8
+          ],
+          "s3_rank": 108,
+          "s3_relpath": "schemes/known/avivorly/2x8x9_m108_Q.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            2,
+            9,
+            8
+          ],
+          "s3_rank": 108,
+          "s3_relpath": "schemes/known/avivorly/2x8x9_m108_Q.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            2,
+            9,
+            8
+          ],
+          "s3_rank": 108,
+          "s3_relpath": "schemes/known/avivorly/2x8x9_m108_Q.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            2,
+            9,
+            8
+          ],
+          "s3_rank": 108,
+          "s3_relpath": "schemes/known/avivorly/2x8x9_m108_Q.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            2,
+            9,
+            8
+          ],
+          "s3_rank": 108,
+          "s3_relpath": "schemes/known/avivorly/2x8x9_m108_Q.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            2,
+            9,
+            8
+          ],
+          "s3_rank": 108,
+          "s3_relpath": "schemes/known/avivorly/2x8x9_m108_Q.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            2,
+            9,
+            8
+          ],
+          "s3_rank": 108,
+          "s3_relpath": "schemes/known/avivorly/2x8x9_m108_Q.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            2,
+            9,
+            8
+          ],
+          "s3_rank": 108,
+          "s3_relpath": "schemes/known/avivorly/2x8x9_m108_Q.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            2,
+            9,
+            8
+          ],
+          "s3_rank": 108,
+          "s3_relpath": "schemes/known/avivorly/2x8x9_m108_Q.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            2,
+            9,
+            8
+          ],
+          "s3_rank": 108,
+          "s3_relpath": "schemes/known/avivorly/2x8x9_m108_Q.json"
+        }
+      ]
+    },
+    {
+      "shape": "4x14x27",
+      "format": [
+        4,
+        14,
+        27
+      ],
+      "rank": 1002,
+      "class": "Q",
+      "scheme_path": "schemes/4x14x27_m1002_Q.json.gz",
+      "mode": "any",
+      "s1_dims": [
+        2,
+        3,
+        14
+      ],
+      "s1_rank": 70,
+      "s1_relpath": "schemes/results/serendipitous_base/2x3x14_m70_4e426348b7c5f4d0a4d619d6c0bd3e1b752ed81e_ZT.json",
+      "s2_dims": [
+        2,
+        9,
+        1
+      ],
+      "s2_rank": 18,
+      "s2_relpath": "naive",
+      "bud_groups": 16,
+      "s3_substitutions": [
+        {
+          "axis": "U",
+          "bud_size": 6,
+          "s3_dims": [
+            2,
+            9,
+            6
+          ],
+          "s3_rank": 83,
+          "s3_relpath": "schemes/known/avivorly/2x6x9_m83_Q.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 6,
+          "s3_dims": [
+            2,
+            9,
+            6
+          ],
+          "s3_rank": 83,
+          "s3_relpath": "schemes/known/avivorly/2x6x9_m83_Q.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 6,
+          "s3_dims": [
+            2,
+            9,
+            6
+          ],
+          "s3_rank": 83,
+          "s3_relpath": "schemes/known/avivorly/2x6x9_m83_Q.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 6,
+          "s3_dims": [
+            2,
+            9,
+            6
+          ],
+          "s3_rank": 83,
+          "s3_relpath": "schemes/known/avivorly/2x6x9_m83_Q.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 4,
+          "s3_dims": [
+            2,
+            9,
+            4
+          ],
+          "s3_rank": 58,
+          "s3_relpath": "schemes/results/ZT/2x4x9_m58_ZT.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 4,
+          "s3_dims": [
+            2,
+            9,
+            4
+          ],
+          "s3_rank": 58,
+          "s3_relpath": "schemes/results/ZT/2x4x9_m58_ZT.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 4,
+          "s3_dims": [
+            2,
+            9,
+            4
+          ],
+          "s3_rank": 58,
+          "s3_relpath": "schemes/results/ZT/2x4x9_m58_ZT.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 4,
+          "s3_dims": [
+            2,
+            9,
+            4
+          ],
+          "s3_rank": 58,
+          "s3_relpath": "schemes/results/ZT/2x4x9_m58_ZT.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 4,
+          "s3_dims": [
+            2,
+            9,
+            4
+          ],
+          "s3_rank": 58,
+          "s3_relpath": "schemes/results/ZT/2x4x9_m58_ZT.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 4,
+          "s3_dims": [
+            2,
+            9,
+            4
+          ],
+          "s3_rank": 58,
+          "s3_relpath": "schemes/results/ZT/2x4x9_m58_ZT.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 4,
+          "s3_dims": [
+            2,
+            9,
+            4
+          ],
+          "s3_rank": 58,
+          "s3_relpath": "schemes/results/ZT/2x4x9_m58_ZT.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 4,
+          "s3_dims": [
+            2,
+            9,
+            4
+          ],
+          "s3_rank": 58,
+          "s3_relpath": "schemes/results/ZT/2x4x9_m58_ZT.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 4,
+          "s3_dims": [
+            2,
+            9,
+            4
+          ],
+          "s3_rank": 58,
+          "s3_relpath": "schemes/results/ZT/2x4x9_m58_ZT.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 4,
+          "s3_dims": [
+            2,
+            9,
+            4
+          ],
+          "s3_rank": 58,
+          "s3_relpath": "schemes/results/ZT/2x4x9_m58_ZT.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 3,
+          "s3_dims": [
+            2,
+            9,
+            3
+          ],
+          "s3_rank": 45,
+          "s3_relpath": "schemes/results/serendipitous_base/2x3x9_m45_6ae2c908a899e41ace697ff0fd9d664dd1fae613_ZT.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 3,
+          "s3_dims": [
+            2,
+            9,
+            3
+          ],
+          "s3_rank": 45,
+          "s3_relpath": "schemes/results/serendipitous_base/2x3x9_m45_6ae2c908a899e41ace697ff0fd9d664dd1fae613_ZT.json"
+        }
+      ]
+    },
+    {
+      "shape": "4x20x21",
+      "format": [
+        4,
+        20,
+        21
+      ],
+      "rank": 1080,
+      "class": "Z",
+      "scheme_path": "schemes/4x20x21_m1080_Z.json.gz",
+      "mode": "Z",
+      "s1_dims": [
+        2,
+        3,
+        10
+      ],
+      "s1_rank": 50,
+      "s1_relpath": "schemes/results/serendipitous_base/2x3x10_m50_fc89070a9b3ee765f588fa8dd02f8e3237cd9076_ZT.json",
+      "s2_dims": [
+        2,
+        7,
+        2
+      ],
+      "s2_rank": 25,
+      "s2_relpath": "schemes/results/serendipitous_base/2x2x7_m25_ba1e7b672e2091b5e1ab9358893b60b34a271196_ZT.json",
+      "bud_groups": 16,
+      "s3_substitutions": [
+        {
+          "axis": "U",
+          "bud_size": 4,
+          "s3_dims": [
+            2,
+            7,
+            8
+          ],
+          "s3_rank": 85,
+          "s3_relpath": "schemes/known/avivorly/2x7x8_m85_Z.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 4,
+          "s3_dims": [
+            2,
+            7,
+            8
+          ],
+          "s3_rank": 85,
+          "s3_relpath": "schemes/known/avivorly/2x7x8_m85_Z.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 4,
+          "s3_dims": [
+            2,
+            7,
+            8
+          ],
+          "s3_rank": 85,
+          "s3_relpath": "schemes/known/avivorly/2x7x8_m85_Z.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 4,
+          "s3_dims": [
+            2,
+            7,
+            8
+          ],
+          "s3_rank": 85,
+          "s3_relpath": "schemes/known/avivorly/2x7x8_m85_Z.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 3,
+          "s3_dims": [
+            2,
+            7,
+            6
+          ],
+          "s3_rank": 65,
+          "s3_relpath": "schemes/results/ZT/2x6x7_m65_ZT.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 3,
+          "s3_dims": [
+            2,
+            7,
+            6
+          ],
+          "s3_rank": 65,
+          "s3_relpath": "schemes/results/ZT/2x6x7_m65_ZT.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 3,
+          "s3_dims": [
+            2,
+            7,
+            6
+          ],
+          "s3_rank": 65,
+          "s3_relpath": "schemes/results/ZT/2x6x7_m65_ZT.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 3,
+          "s3_dims": [
+            2,
+            7,
+            6
+          ],
+          "s3_rank": 65,
+          "s3_relpath": "schemes/results/ZT/2x6x7_m65_ZT.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 3,
+          "s3_dims": [
+            2,
+            7,
+            6
+          ],
+          "s3_rank": 65,
+          "s3_relpath": "schemes/results/ZT/2x6x7_m65_ZT.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 3,
+          "s3_dims": [
+            2,
+            7,
+            6
+          ],
+          "s3_rank": 65,
+          "s3_relpath": "schemes/results/ZT/2x6x7_m65_ZT.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 3,
+          "s3_dims": [
+            2,
+            7,
+            6
+          ],
+          "s3_rank": 65,
+          "s3_relpath": "schemes/results/ZT/2x6x7_m65_ZT.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 3,
+          "s3_dims": [
+            2,
+            7,
+            6
+          ],
+          "s3_rank": 65,
+          "s3_relpath": "schemes/results/ZT/2x6x7_m65_ZT.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 3,
+          "s3_dims": [
+            2,
+            7,
+            6
+          ],
+          "s3_rank": 65,
+          "s3_relpath": "schemes/results/ZT/2x6x7_m65_ZT.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 3,
+          "s3_dims": [
+            2,
+            7,
+            6
+          ],
+          "s3_rank": 65,
+          "s3_relpath": "schemes/results/ZT/2x6x7_m65_ZT.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            2,
+            7,
+            4
+          ],
+          "s3_rank": 45,
+          "s3_relpath": "schemes/results/ZT/2x4x7_m45_ZT.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            2,
+            7,
+            4
+          ],
+          "s3_rank": 45,
+          "s3_relpath": "schemes/results/ZT/2x4x7_m45_ZT.json"
+        }
+      ]
+    },
+    {
+      "shape": "10x13x27",
+      "format": [
+        10,
+        13,
+        27
+      ],
+      "rank": 2137,
+      "class": "Z",
+      "scheme_path": "schemes/10x13x27_m2137_Z.json.gz",
+      "mode": "ZT",
+      "s1_dims": [
+        2,
+        3,
+        13
+      ],
+      "s1_rank": 65,
+      "s1_relpath": "schemes/results/serendipitous_base/2x3x13_m65_b781fcc8cac01b1fba00d51fa7706b582ae23f35_ZT.json",
+      "s2_dims": [
+        5,
+        9,
+        1
+      ],
+      "s2_rank": 45,
+      "s2_relpath": "naive",
+      "bud_groups": 16,
+      "s3_substitutions": [
+        {
+          "axis": "U",
+          "bud_size": 5,
+          "s3_dims": [
+            5,
+            9,
+            5
+          ],
+          "s3_rank": 161,
+          "s3_relpath": "schemes/results/ZT/5x5x9_m161_ZT.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 5,
+          "s3_dims": [
+            5,
+            9,
+            5
+          ],
+          "s3_rank": 161,
+          "s3_relpath": "schemes/results/ZT/5x5x9_m161_ZT.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 5,
+          "s3_dims": [
+            5,
+            9,
+            5
+          ],
+          "s3_rank": 161,
+          "s3_relpath": "schemes/results/ZT/5x5x9_m161_ZT.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 5,
+          "s3_dims": [
+            5,
+            9,
+            5
+          ],
+          "s3_rank": 161,
+          "s3_relpath": "schemes/results/ZT/5x5x9_m161_ZT.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 4,
+          "s3_dims": [
+            5,
+            9,
+            4
+          ],
+          "s3_rank": 132,
+          "s3_relpath": "schemes/results/ZT/4x5x9_m132_ZT.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 4,
+          "s3_dims": [
+            5,
+            9,
+            4
+          ],
+          "s3_rank": 132,
+          "s3_relpath": "schemes/results/ZT/4x5x9_m132_ZT.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 4,
+          "s3_dims": [
+            5,
+            9,
+            4
+          ],
+          "s3_rank": 132,
+          "s3_relpath": "schemes/results/ZT/4x5x9_m132_ZT.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 4,
+          "s3_dims": [
+            5,
+            9,
+            4
+          ],
+          "s3_rank": 132,
+          "s3_relpath": "schemes/results/ZT/4x5x9_m132_ZT.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 4,
+          "s3_dims": [
+            5,
+            9,
+            4
+          ],
+          "s3_rank": 132,
+          "s3_relpath": "schemes/results/ZT/4x5x9_m132_ZT.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 4,
+          "s3_dims": [
+            5,
+            9,
+            4
+          ],
+          "s3_rank": 132,
+          "s3_relpath": "schemes/results/ZT/4x5x9_m132_ZT.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 4,
+          "s3_dims": [
+            5,
+            9,
+            4
+          ],
+          "s3_rank": 132,
+          "s3_relpath": "schemes/results/ZT/4x5x9_m132_ZT.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 4,
+          "s3_dims": [
+            5,
+            9,
+            4
+          ],
+          "s3_rank": 132,
+          "s3_relpath": "schemes/results/ZT/4x5x9_m132_ZT.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 4,
+          "s3_dims": [
+            5,
+            9,
+            4
+          ],
+          "s3_rank": 132,
+          "s3_relpath": "schemes/results/ZT/4x5x9_m132_ZT.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 4,
+          "s3_dims": [
+            5,
+            9,
+            4
+          ],
+          "s3_rank": 132,
+          "s3_relpath": "schemes/results/ZT/4x5x9_m132_ZT.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 3,
+          "s3_dims": [
+            5,
+            9,
+            3
+          ],
+          "s3_rank": 102,
+          "s3_relpath": "schemes/results/ZT/3x5x9_m102_ZT.json"
+        },
+        {
+          "axis": "U",
+          "bud_size": 2,
+          "s3_dims": [
+            5,
+            9,
+            2
+          ],
+          "s3_rank": 71,
+          "s3_relpath": "schemes/results/ZT/2x5x9_m71_ZT.json"
+        }
+      ]
+    }
+  ]
+}

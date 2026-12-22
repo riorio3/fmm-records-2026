@@ -1,0 +1,5 @@
+_bases_cache/
+perminov_dense/
+__pycache__/
+*.pyc
+.DS_Store

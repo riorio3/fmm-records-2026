@@ -14,8 +14,21 @@ Every scheme strictly beats the unified 6-registry floor as of December 20–21,
 - **Format & Index:** MatMulCatalog `matmulcatalog-index/1`, Layout 2 (`sparse-rows`), `c_order: "column-major"` (Perminov/MatMulCatalog native convention)
 - **License:** `CC-BY-4.0`
 
-## Method & Provenance
-Each scheme is constructed explicitly in exact `fractions.Fraction` arithmetic via **multi-bud serendipitous products** combining published small base decompositions from [`dronperminov/FastMatrixMultiplication`](https://github.com/dronperminov/FastMatrixMultiplication) (identifying shared factor buds across all three tensor axes and substituting lower-rank block schemes simultaneously). No floating-point rounding is used at any stage. Every scheme was independently certified by (1) a zero-dependency pure-Python exact Brent contraction checker, (2) a SymPy symbolic matrix polynomial identity check `C_alg(A, B) - A * B == 0`, and (3) a 6-check adversarial gauge/symmetry/degeneracy audit.
+## Method, Encoding & Reproducibility
+- **Technical Write-Up:** See [`METHOD.md`](METHOD.md) for the full algebraic formulation of **multi-bud serendipitous products** across all three tensor axes $(U, V, W)$, exact prior-art baseline details, and encoding specification.
+- **Perminov Encoding Compatibility:** Every file uses **Perminov's exact 0-based index convention** (`n = [n1, n2, n3]`, `m = rank`, `A` row-major, `B` row-major, `C` column-major `k*n1 + i`), stored compactly as MatMulCatalog Layout 2 sparse rows (`u_sparse`, `v_sparse`, `w_sparse` of `[flat_index, coefficient]` pairs). To expand any or all schemes to **exact Perminov dense JSON (`u`/`v`/`w`)**:
+  ```bash
+  python3 to_perminov_dense.py schemes/4x12x28_m890_Z.json.gz -o 4x12x28_m890_Z_dense.json --verify
+  # Or convert all 38 schemes at once:
+  python3 to_perminov_dense.py --all --out-dir perminov_dense --verify
+  ```
+- **Reproduce From Scratch (Zero Third-Party Dependencies):** All 38 base-scheme recipes (pinned to [`dronperminov/FastMatrixMultiplication`](https://github.com/dronperminov/FastMatrixMultiplication) commit `8e63d70`) are recorded in [`recipes.json`](recipes.json) and reproduced in exact `fractions.Fraction` arithmetic by [`synthesize.py`](synthesize.py):
+  ```bash
+  # Using a local clone of Perminov's repository:
+  python3 synthesize.py --perminov-dir /path/to/FastMatrixMultiplication --verify
+  # Or auto-fetch only the required base JSON files from GitHub (commit 8e63d70):
+  python3 synthesize.py --fetch-bases --shape 4x12x28 --verify
+  ```
 
 ## Independent Verification (Zero Third-Party Dependencies)
 ```bash
